@@ -1,0 +1,1897 @@
+﻿ID_Venda,Data,Servico,Categoria,Preco,ID_Cliente,Nome_Cliente
+V00001,09/06/2026,Pedicure com Podologia,Pé,120.00 ,C030,Vanessa Martins
+V00002,09/06/2026,Banho de Gel,Mão,R$125,,priscila souza
+V00003,09/06/2026,Esmaltação em Gel nos Pés,Pé,72.00,C078,Maria
+V01296,17-10-2026,Micro pigmentação,Sob.,585.00,C082,juliana carvalho
+V00005,09/06/26,MANUTENÇÃO DE FIBRA,Mão,120.00,C024,Yasmin Araújo
+V00311,09/07/2026,Spa das Mãos,mão,65.00,C019,bruna silva
+V00007,09/06/2026,BANHO DE GEL,Mão,110.00,C089,YASMIN BARROS
+V00008,09/06/2026,Esmaltação em Gel,Mão,"70,00",C17,Beatriz Martins
+V01622,20/11/2026,Banho de Gel,mão,93.50,C087,Fernanda Freitas
+V00010,9/6/2026,Alongamento em Gel,Mão,190.00,C067,Helena Barros
+V00011,10/06/2026,Manicure simples,Mão,R$45,C058,Eduarda Moreira
+V00012,10/06/2026,Esmaltação em Gel nos Pés,pe,"80,00",C035,Raquel F.
+V00013,10/06/2026,BLINDAGEM DE UNHAS,Mão,810.00,C003,Carolina Almeida
+V00014,10/06/2026,,Pé,45 reais,C108,Yasmin Alves
+V00015,sab,Esmaltação em Gel,Mão,"R$ 70,00",C040,Daniela Oliveira
+V00016,10/06/2026,design com henna,,60.00,C113,Isabela Rodrigues
+V00017,10/06/2026,Manicure  Simples,MÃO,35.00,C100,Raquel Araújo
+V00018,10/06/26,gel pé,pe,80.00,C023,Camila Rodrigues
+V00019,10 jun 2026,Retoque de Micropigmentação,Sobrancelha,"R$ 270,00",,?
+V00515,31/07/2026,nail art,Mão,45.00,C059,Yasmin Santos
+V00021,2026-06-10,Fibra de Vidro nos Pés,Pé,"R$ 140,00",C031, Natália Souza
+V00022,10/06/2026,MANUTENÇÃO DE FIBRA,Mão,120.00,6,Sabrina
+V00023,11/06/2026,Design de Sobrancelha,Sob.,45.00,C111, Luana Alves
+V00024,11/06/2026,Blindagem de unhas,,"76,5",C037,Tatiana Oliveira
+V00025,11-06-2026,manutencao de fibra,Mão,"R$ 120,00",69,Carolina Pereira
+V00026,11/06/2026,banho de gel,,"R$ 110,00",C006,sabrina teixeira
+V00027,11/06/2026,Pedicure Simples,Pé,38.25,C119,Renata Fernandes
+V00028,11/06/2026,Manutenção de Fibra,Mão,120.00,C100,Raquel Araújo
+V0029,11/06/2026,esmalt. gel,MÃO,"R$ 85,00",C113,Isabela Rodrigues
+V00030,11/06/2026,Manicure Simples,Mão,35,,tatiana rodrigues
+V00031,11/06/2026,Fibra de Vidro nos Pés,Pé,160.00 ,C089,YASMIN BARROS
+V00032,11/06/2026,Brow Lamination,sobrancelhas,"130,00",C084,larissa ribeiro
+V00033,11/06/2026,Design com Henna,Sobrancelha,"60,00",C069,
+V00034,11/06/2026,Spa dos Pés,Pé,"R$ 95,00",76,Mariana
+V00035,11/06/2026,Manutenção de Fibra,mão,120,C097,Gabriela M.
+V00036,11/06/2026,Blindagem de Unhas,Mão,90.00,C108,Yasmin Alves
+V00037,11/06/2026,design de sombrancelha,Sobrancelha,45.00,C081,Isabela Mendes
+V00038,11/06/2026,Spa dos Pés,Pé,95.00,C069,Carolina Pereira
+V00039,12/06/2026,Fibra de Vidro nos Pés,pé,"R$ 140,00",C089,YASMIN BARROS
+V00040,12/06,gel pé,Pé,80.00,c013,ANA ALVES
+V00802,29.08.2026,Pedicure Simples,Pé,45.00,C059,Yasmin Santos
+V00042,12/06/2026,Fibra de Vidro,mão,175.00,C064,Amanda Cardoso
+V00043,12/06/2026,henna,Sobrancelha,60.00,C079,Camila Barros
+V00044,12/06/2026,Blindagem de unhas,Mão,90.00,C022,Eduarda Nascimento
+V00045,12/06/26,Design com Henna,Sobrancelha,60 reais,C112,Patrícia Nascimento
+V00046,12-06-2026,Design de sobrancelha,,R$45,C094,Mariana
+V00421,22/07/26,Fibra de Vidro,Mãos,180.00,c027,Gabriela Fernandes
+V00934,12/09/26,Manicure Simples,Mão,"R$ 35,00",C024,Yasmin Araújo
+V00049,12/06/2026,Design com Hena,Sobrancelha,"R$ 60,00",C082,Juliana Carvalho
+V00050,12/06/26,Desing de Sobrancelha,sobrancelha,450.00,C076,Mariana Rocha
+V00051,12/06/2026,spa mãos,Mãos,"65,00",C034,daniela barros
+V00052,12/06/2026,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C071,Natália Alves
+V00053,12/06/2026,manicure,Mão,35.00,C037,Tatiana Oliveira
+V00054,2026-06-12,pedicure simpres,pe,45.00,C021,tatiana gomes
+V00055,12/06/2026,spa pés,pe,95.00,,ISABELA SANTOS
+V00056,13/06/2026,Blindagem de Unhas,Mão,90.00,C114,Débora Alves
+V00057,13/06/2026,Design com Hena,SOBRANCELHA,75 reais,C099,Debora Silva
+V00058,13/06/2026,banho de gel,Mão,-110.00,C053,Vanessa Almeida
+V00059,13/06/2026,PEDICURE,Pés,45.00,C096,Aline  Pereira
+V00060,13-06-2026,Spa das Mãos,Mão,R$65,C036,Paula Rodrigues
+V00061,13/06/2026,Esmaltação em Gel nos Pés,Pés,R$80,C104,Beatriz Monteiro
+V00565,06/08/2026,Manicure  Simples,Mão,35.00,C078,Maria
+V00063,13/06/2026,Pedicure Simples,PÉ,38.25 ,C089,Yasmin Barros
+V01374,26/10/2026,Retoque de Micropigmentação,Sob.,,C058,Eduarda Moreira
+V00065,13 jun 2026,Banho gel,Mao,110 reais,C62,Juliana Rodrigues
+V00066,13/06/2026,Alongamento em Gel,Mao,?,117,Tatiana Lima
+V00067,13/06/26,SPA DAS MÃOS,Mão,?,C097,gabriela moreira
+V00068,13-06-2026,fibra d vidro,Mão,R$170,C009,Isabela Santos
+V00069,13.06.2026,Micropigmentação,Sobrancelha,585.00,C027,Gabriela
+V00070,13-06-2026,Fibra de Vidro,MÃO,"R$ 144,00",C063,Débora Monteiro
+V00071,13/06/2026,NailArt,Mão,50.00,C033,Juliana Alves
+V00072,13/06/26,retoque de micropigmentacao,Pé,"R$ 250,00",C095,Priseila Barros
+V00073,15/06/2026,Banho de Gel,MÃO,110.00 ,C080,Patricia Freitas
+V01330,22/10/2026,Fibra de Vidro,MÃO,160.00,C091,Daniela G.
+V00075,15.06.2026,pedicure simpres,pe,"45,00",C107,LETÍCIA OLIVEIRA
+V00076,15/06/2026,Banho de Gel,Pé,"R$ 110,00",C91,daniela gomes
+V00077,15/06/2026,PEDICURE,Pe,"R$ 45,00",C007,Amanda Alves
+V01732,30.11.2026,Manicure  Simples,Mão,"R$31,50",C028,Raquel Nascimento
+V00079,15 jun 2026,Design de Sobrancelha,SOBRANCELHA,45.00,C017,BEATRIZ MARTINS
+V00080,16/6/2026,,Mãos,50.00,C096,Aline Pereira
+V00081,2026-06-16,Desing de Sobrancelha,sobrancelha,"45,00",c074,Amanda Monteiro 
+V00082,16/06/2026,Pedicure com Podologia,Pé,120,C035,Raquel Fernandes
+V00083,,Manicure Simples,Mão,35.00,C112,Patrícia Nascimento
+V00084,16-06-2026,Pedicure  Simples,Pé,38.25,C051,Raquel Barros 
+V00085,16/06/2026,ESMALTAÇÃO EM GEL,MÃO,70.00,C027,Gabriela Fernandes
+V00086,16/06/2026,Design com Hena,Sobrancelha,70,C094,cliente nova
+V00087,16/6/2026,Manicure Simples,Mão,35.00,C095,priscila barros
+V00088,16/06/2026,Spa dos pés,Pé,95,,Yasmin Nascimento
+V00089,ontem,mani simples,Mão,R$35,C028,Raquel Nascimento
+V00090,17/06/2026,Pedicure Simples,pe,"R$ 45,00",C063,Débora Monteiro
+V00091,17/06/2026,fibra nos pes,Pé,140.00,C044,Larissa Barros
+V00092,17/06/26,FIBRA DE VIDRO,Mão,160.00,C019,Bruna  Silva
+V00093,17/06/2026,Pedicure Simples,Pé,45,C098,Yasmin Ribeiro
+V00094,17/06/26,Spa das Mãos,Mão,65.00,C096,Aline Pereira
+V00095,2026-06-17,Alongamento em Gel,Mão,190.00,c015,Renata Cardoso
+V00096,17/06/26,ESMALTAÇÃO EM GEL,Mao,70.00 ,C004,Beatriz P.
+V00097,18/06/2026,Spa dos pés,Pé,95.00,C019,Bruna Silva
+V00098,18/06/2026,Design com Hena,,R$60,C079,camila barros
+V00099,18/06/2026,Esmaltação em Gel,Mao,70.00,C007,amiga da Bia
+V00100,18/06/2026,Design de Sobrancelha,sobrancelhas,40.50,C055,Débora Barros
+V00101,18/06/26,esmalt. gel,Mão,80,C104,Beatriz Monteiro
+V00102,18/06/26,Esmaltação em Gél,Mão,70,C098,
+V00103,2026-06-18,Fibra vidro,,160.00,C71,Natália Alves
+V0104,18/06/2026,Design com Hena,sobrancelhas,60.00,C119,Renata Fernandes
+V00105,18/06/2026,Pedicure Simples,Pe,"R$ 45,00",C096,Aline Pereira
+V00106,18/6/2026,Fibra de Vidor,Mão,"160,00",C089,Yasmin Barros
+V01161,06/10/2026,ALONGAMENTO EM GEL,MÃO,"190,00",C006,Sabrina Teixeira
+V00108,2026-06-18,Alongamento em Gel,Mãos,190.00,C029,bruna santos
+V00109,18/06/2026,Nail Art,Mão,50.00,C092,Amanda Teixeira
+V00110,18/6/2026,gel pé,pé,80.00,C089,Yasmin
+V00111,19/06/2026,PEDICURE,Pés,45.00,C088,yasmin nascimento
+V00112,19/06/2026,Manicure Simples,Mão,35.00 ,C024,Yasmin Araújo
+V00113,19/06/2026,Pedicure Simples,Pé,?,C038,Maria Freitas
+,,,,,,
+V00114,19/06/2026,SPA DOS PÉS,Pé,95.00 ,C117,TATIANA LIMA
+V00115,19/06/2026,Manicure Simples,Mao,fiado,C007,amanda alves
+V00116,19/06/2026,Fibra de Vidro,MÃO,"R$ 160,00",C012,Mariana Mendes
+V00117,19/06/2026,Pedicure Simples,pe,45.00 ,c117,Tatiana Lima
+V00118,19/06/2026,Alongamento em Gel,Mão,190 reais,7,
+V00119,19 jun 2026,gel pé,,80.00,C114, Débora Alves
+V00120,19.06.2026,gel pé,,68.00,C067,Helena Barros
+V00121,19/6/2026,Blindagem de Unhas,,81,C043,Hesena Nascimento
+V00122,19-06-2026,banho de gel,,110,C094,Mariana Souza 
+V00123,19/06/2026,Design de sobrancelha,sobrancelha,45.00,,Mariana Rocha
+V00124,19/06/2026,BANHO DE GEL,Mao,"R$ 110,00",C118, Helena Freitas
+V00125,20/06/2026,pedi simples,Pé,"R$ 45,00",C057, Beatriz Freitas
+V00126,20 jun 2026,Design de Sobrancelha,sobrancelha,"R$ 45,00",C085,Carolina Alves
+V00127,20/06/2026,Pedicure  Simples,Pé,"45,00",C116,Tatiana Rodrigues
+V00128,20/06/2026,Esmaltação em Gel,Mãos,70.00,C118,Helena Freitas
+V00129,20/06/26,Esmaltação em Gél,Mao,R$80,C076,mariana rocha
+,,,,,,
+V00130,20/06/2026,nail arte,mao,50.00,C019,bruna silva
+V00131,20/06/2026,Pedicure c/ podologia,pé,120.00,C069,Carolina Pereira
+V00132,20/06/26,Tintura de Sobrancelha,Sob.,40.00,C031,Natália Souza
+V00133,20/06/2026,Brow Lamination,Sobrancelha,130.00 ,C069,Carolina Pereira
+V00134,20/06/2026,ALONGAMENTO EM GEL,Mão,R$190,C101,Luana Silva 
+V00135,20/06/26,Remoção de Gel/Fibra,Mao,45 reais,C106,vanessa rocha
+V00136,20/06/26,Pedicure Simples,Pé,45.00 ,C120,Larissa Souza
+V00137,20/06/2026,Pedicure simples,Pé,"45,00",,Sabrina Nascimento
+V00138,20/06/2026,nail art,Mão,50.00,C043,Helena  Nascimento
+V00139 ,20/06/2026,pedicure,Pé,65,C030,Vanessa Martins
+V00140,20/06/26,SPA DAS MÃOS,Mao,R$65,C114,Débora Alves
+V00141,20/06/26,Design de Sobrancelha,Sobrancelha,R$45,C088,Yasmin Nascimento
+V00142,20.06.2026,Esmaltação em Gel,Mao,70.00,C118,Helena Freitas
+--- semana 3 ---,,,,,,
+V00143,2026-06-20,Design com Hena,Sobrancelha,"R$ 70,00",0000,Renata Cardoso 
+V00144,20/06,BLINDAGEM DE UNHAS,MÃO,"90,00",C088,Yasmin
+V00145,20/06/26,retoque de micropigmentacao,Sobrancelha,"250,00",C046,Patricia Fernandes
+V00146,22/6/2026,design c/ henna,SOBRANCELHA,R$60,C109,Yasmin Pereira
+V00147,2026-06-22,BANHO DE GEL,Mão,110.00,C095,Priscila Barros
+V01127,,Design com Henna,Sobrancelha,R$54,C024,amiga da Bia
+V00149,22/6/2026,TINTURA DE SOBRANCELHA,Sobrancelha,"R$ 60,00",C097,Gabriela Moreira
+V00150,22/06/2026,SPA DOS PÉS,Pé,95.00,C015,Renata Cardoso
+V00151,22/06/2026,Manicure Simples,Mão,29.75,C043,Helena Nascimento
+V00152,23-06-2026,Pedicure Simples,Pé,45.00,C078,maria souza
+V00153,2026-06-23,Manicure Simples,Mão,35.00,C111,Luana Alves
+V00154,23/6/2026,brow lamination ,sobrancelhas,130.00,C021,Tatiana Gomes
+V00155,2026-06-23,Fibra de Vidro,mao,160.00,C003,Carolina A.
+V00156,23/06/2026,spa dos pes,,95,C024,Yasmin Araújo
+V00157,23/06/2026,PEDICURE,Pés,45.00,C088,yasmin nascimento
+V00158,23/06/26,Design com Henna,sobrancelhas,60.00,c026,Helena Souza 
+V00159,23/06/26,Fibra de Vidro,Mão,?,C079,camila barros
+V00160,24/06/2026,Alongamento em Gel,mão,"190,00",C119,não anotou
+V00161,24/06/26,PEDICURE,Pé,"R$ 65,00",C091,DANIELA GOMES
+V00162,24/06/2026,fibra de vidro pé,Pé,"R$ 140,00",C107,Leticia Oliveira
+V00163,24/06/26,Fibra de Vidro,mao,"160,00",C104,Beatriz  Monteiro
+V00164,24/06/26,Fibra de Vidro,,R$160,C097,Gabriela Moreira
+V00165,24/06/2026,Esmaltação em Gél,Mão,85.00,C-014,Aline Cardoso
+V00166,24.06.2026,Manicure simples,Mão,"29,8",C049,Tatiana Freitas
+V00167,24/06,Banho de Gel,mão,110 reais,C058,Eduarda Moreira
+V00168,24-06-2026,Design com Henna,Sobrancelha,60,C049,Tatiana Freitas
+V00169,24-06-2026,Esmaltação em Gel,Mão,fiado,C114,
+V00170,24/06/2026,along. gel,MÃO,190.00,C111,Luana Alves 
+V00171,25/06/2026,Fibra de Vidro,Mão,160.00,C089,Yasmin Barros
+V00172,25-06-2026,design com henna,Sobrancelha,"R$ 51,00",C077,juliana moreira
+V00632,13/08/2026,MANUTENÇÃO DE FIBRA,Mão,120.00,c058,eduarda moreira
+V00174,2026-06-25,Spa dos Pés,Pé,95.00,C080,Patrícia Freitas
+V00175,25/06/2026,manicure,Mão,29.75,30,Vanessa Martins
+V00176,25/06/2026,Brow Lamination,Sombrancelha,110.50,C028,Raquel Nascimento
+V00177,25-06-2026,Brow Lamination,sobrancelhas,130 reais,C039,Beatriz Moreira
+V00708,21/08/2026,Fibra de Vidro,mao,160.00,C067,helena barros
+V00179,25/06/2026,Esmaltação em Gel,Mão,R$70,C062,Juliana Rodrigues
+V00180,2026-06-25,Micropigmentação,,?,C058,Eduarda Moreira
+V00181,25/06/2026,blindagem,Mão,"R$ 90,00",c015,Renata Cardoso
+V00182,25/06/2026,micropigmetação,,?,C6,Sabrina T.
+V00183,25/06/26,Micropigmentação,Sobrancelha,"R$ 552,50",C109,Yasmin
+V00184,25/06/2026,Pedicure  Simples,Pé,45.00 ,C119,Renata Fernandes
+V00185,2026-06-26,Esmaltação em Gel,Mão,70.00,C019,Bruna Silva
+V00186,26/06/2026,Esmaltacao em gel nos pes,Pé,"R$ 95,00",C088,Yasmin Nascimento
+V00187,26/06/2026,Fibra de Vidro,mao,180.00 ,C019, Bruna Silva
+V00188,2026-06-26,fibra de vidro,Mão,?,C027,Gabriela Fernandes
+V00189,26/06/2026,Esmaltação em Gel,Mão,63.00,C113,isabela rodrigues
+V00190,26/06/26,TINTURA DE SOBRANCELHA,Sobrancelha,40.00,C074,Amanda Monteiro
+V00191,26/06/2026,henna,Sobrancelha,R$60,,Bruna Silva
+,26/06/2026,Pedicure Simples,Pé,"45,00",C004,BEATRIZ PEREIRA
+V00581,07/08/26,Manicure  Simples,Mão,R$35,C009,Isabela Santos
+V00194,26/06/2026,design sobrancelha,Sobrancelha,"40,5",C070,Beatriz Teixeira
+V00195,26 jun 2026,Micropigmentação,Sobrancelha,650.00,7, Amanda Alves
+V00196,26/06/2026,REMOÇÃO,Mão,60.00,C062,Juliana Rodrigues
+V00197,26/06/2026,design com henna,Sobrancelha,51.00,C059,Yasmin Santos
+V00198,26/06/2026,Manicure Simples,Mão,R$50,C009,
+V00199,26/6/2026,Esmaltação em Gel nos Pés,Pé,R$80,0000,Patrícia Freitas
+V00200,26/06/2026,Pedicure Simples,Pé,45 reais,C038,Maria Freitas
+V00201,27/06/2026,Esmaltação em Gel nos Pés,Pé,"R$ 80,00",C111,amiga da Bia
+V00202,27/06/26,nail art,MÃO,50,C112,Patrícia Nascimento
+V00203,27/06/2026,Blindagem de Unhas,,90.00,C096,Aline Peieira
+V00204,27/06/2026,Fibra de Vidro,Mao,"R$ 160,00",C117,Tatiana Lima
+V00205,27/06/2026,Manicure Simples,mão,"R$ 35,00",C011,Aline A.
+V00206,27/06/2026,Manutenção de Fibra,Mão,102.00,C019,Bruna Silva
+V00207,27/06/2026,Esmaltação em Gel nos Pés,Pé,"80,00",C056, Tatiana Alves
+V00208,27/06/2026,Blindagem de Unhas,,"76,50",C114,Débora Alves
+V00209,27/06/2026,Pedicure  Simples,Pé,R$45,C049,Tatiana
+V00210,27/06/26,Esmaltação em Gel nos Pés,Pe,"68,00",C028,Raquel Nascimento
+V00211,27/06/2026,Esmaltação em Gel,Mão,70 reais,C037,tatiana oliveira
+V00212,27/06/2026,Pedicure Simples,PÉ,R$45,C099,Débora Silva
+V00213,27/06/2026,PEDICURE,Pé,45.00,C082,Juliana
+V00214,27/06/2026,Manicure Simples,mao,,C036,Paula Rodrigues
+V00215,27/06/2026,MANUTENÇÃO DE FIBRA,Mão,102,C026,Helena Souza
+V00216,27/06/2026,manicure,Mão,55.00,C096,Aline Pereira
+V00217,2026-06-27,Fibra de Vidor,Mão,160.00 ,C058,EDUARDA MOREIRA
+V00218,27/06/2026,pedicure podologia,Pé,130.00,C100,RAQUEL ARAÚJO
+V00219,29/06/2026,esmalt. gel,Mão,"R$ 63,00",C097,Gabriela Moreira
+V00220,29/06/2026,along. gel,Mãos,190,C089,YASMIN BARROS
+V00221,29/06/2026,Alongamento em Gel,,"161,5",C097,Gabriela M.
+V00222,29/06/2026,esmalt. gel,Mao,"R$ 70,00",C090,Eduarda Souza
+V00223,29/06/2026,banho de jel,Mão,120.00,C028,Raquel Nascimento
+V00224,30/06/26,Esmaltação em Gel,,90.00,C033,Juliana Alves
+V00225,30/06/2026,nail art,mao,50.00,C019,Bruna S.
+V00226,30/06/26,PEDICURE,Pe,"45,00",C089,Yasmin Barros
+V00227,30/06/2026,Fibra de Vidro nos Pés,Pé,155.00,C059,Yasmin S.
+V00228,30/06/26,Pedicure Simples,Pé,0,C079,Camila Barros
+V00229,30/06/26,Esmaltação em Gél,Mão,70.00,C006,SABRINA TEIXEIRA
+V00230,2026-06-30,Esmaltação em Gel nos Pés,pe,90.00,C107,Letícia Oliveira
+V00231,30/06/2026,Fibra de Vidro,MÃO,"R$ 160,00",C081,ISABELA MENDES
+V00232,30/06/2026,Banho de Gel,MÃO,110.00,C046,PATRÍCIA FERNANDES
+V00233,01/07/2026,Remoção de Gel/Fibra,,45.00,C018,PAULA NASCIMENTO
+V00234,2026-07-01,Manutenção fibra,,120,C096,ALINE PEREIRA
+V00235,01-07-2026,Fibra de Vidro,Mao,160,C22,Eduarda N.
+V00236,01/07/2026,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C088,YASMIN NASCIMENTO
+V00361,15/07/2026,Esmaltacao em gel,MÃO,?,C059,Yasmin Santos
+V00238,01/07/2026,Brow Lamination,Sobrancelha,130.00,C078,maria souza
+V00327,10/07/2026,Pedicure Simples,Pés,45.00,C013,Ana Alves
+V00240,01/07/2026,gel nos pés,pé,80.00,C103,Amanda Lima
+V00241,01/07/2026,Manicure  Simples,Mão,29.75,C062,Juliana Rodrigues
+V00242,01/07/26,design de sombrancelha,Sob.,"R$ 45,00",C009,Isabela Santos
+V00243,01/07/2026,Pedicure simples,Pé,45.00,C069, Carolina Pereira
+V00244,02/07/26,Nail Art,Mão,50.00,C104,Beatriz Monteiro
+V00245,02/07/2026,,mao,58.50 ,C022,eduarda nascimento
+V00246,02/07/26,Design de Sobrancelha,Sobrancelha,R$65,C109,Yasmin Pereira 
+V00247,02/07/2026,Esmaltação em Gel,Mão,70.00,C031,Natália Souza
+V00248,02/07/2026,Remoção de Gel/Fibra,Mão,45.00,0000, Yasmin Araújo
+V00371,16/07/2026,henna,Sobrancelha,60.00,C054,Patrícia M.
+V00250,02/07/2026,gel nos pés,Pé,68.00,C009,Isabela santos
+V00251,02/07/26,Alongamento em Gel,Mãos,190.00,C096,Aline Pereira
+V00252,2026-07-02,design com henna,Sobrancelha,"60,00",45,Letícia  Fernandes
+V00253,02/07/26,MANUTENÇÃO DE FIBRA,mão,120.00,C118,Halena Freitas
+V00254,2/7/2026,PEDICURE,,"R$ 45,00",C117,Tatiana Lima
+V00255,2/7/2026,Design de Sobrancelha,Sobrancelha,45.00 ,C104,Beatriz Monteiro
+V00256,03/07/2026,Fibra de Vidro nos Pés,Pé,"R$ 140,00",C-091,Daniela Gomes
+V00257,03/07/26,BLINDAGEM DE UNHAS,Mão,R$90,C049,Tatiana Freitas
+V00258,03/07/2026,Fibra vidro,Mão,"160,00",C117,Tatiana Lima
+V00259,03/07/2026,ESMALTAÇÃO EM GEL,MÃO,70.00,C009,Isabela S.
+V00260,03/07/2026,design sobrancelha,Sob.,"R$ 60,00",C108,Yasmin Alves
+V00261,03/07/2026,design c/ henna,Sombrancelha,"R$ 60,00",C83,helena mendes
+V00262,03/07/2026,Esmaltacao em gel,mão,70.00,C-094,mariana souza
+V00263,03/07/2026,Pedicure c/ podologia,Pe,R$120,C007,Amanda Alves
+V00264,03/07/2026,RETOQUE MICRO,Sobrancelha,"250,00",C082,Juliana Carvalho
+V00265,03/07/2026,fibra,Mão,160.00,C030,Vanessa
+V00266,04-07-2026,Spa dos Pés,Pé,95.00,C078,MARIA SOUZA
+v00267,04/07/2026,Design de Sobrancelha,Sobrancelha,45.00,C068,Larissa  Pereira
+V00268,04/07/26,Gel mão,Mão,85,,Isabela Mendes
+V00269,04/07/2026,Design com Henna,Sobrancelha,54.00,c076,MARIANA ROCHA
+V00270,4/7/2026,Alongamento em Gel,Mão,R$190,C098,Yasmin Ribeiro
+,,,,total dia: 780,,
+V00271,04/07/26,Esmaltação em Gel,Mão,70.00,C059,Yasmin  Santos
+V00272,4/7/2026,Nail Art,Mão,R$45,C049, Tatiana Freitas
+V00273,4 jul 2026,Blindagem de Unhas,MÃO,fiado,C050,renata oliveira
+V00274,2026-07-04,Manicure simples,Mãos,35.00,C116,Tatiana Rodrigues
+V00275,04/07/2026,Design de Sobrancelha,Sobrancelha,45 reais,C021,Tatiana Gomes
+V00276,04/07/2026,spa pés,pé,95.00,C021,Tatiana Gomes
+V00277,04/07/2026,MANICURE,Mão,35.00,C009,Isabela Santos
+V00278,04/07/2026,Pedicure  Simples,Pé,45.00,C096,?
+V00279,04-07-2026,ALONGAMENTO EM GEL,Mao,"R$ 161,50",C039,beatriz moreira
+V00280,04/07/2026,Esmaltação em Gel nos Pés,Pé,"R$ 68,00",C084,Larissa Ribeiro
+V00281,04/07/2026,Pedicure Simples,Pé,"45,00",C005,Vanessa Souza
+V00282,04/07/2026,Esmaltacao em gel,mao,"R$ 70,00",C059,Yasmin
+V00283,04/07/2026,Blindagem de Unhas,Mão,"R$76,50",C089,Yasmin Barros
+V00284,04/07/26,Manicure Simples,,35.00,C071,Natália Alves
+V00285,06/07/2026,Pedicure Simples,Pé,R$45,C053,VANESSA ALMEIDA
+V00286,06/07/26,tintura sob.,Sob.,"36,00",C032,DÉBORA CARVALHO
+V00287,06/07/2026,manutenção de fibra,mao,120,C-096,Aline Pereira
+V00288,06/07/2026,FIBRA PÉ,,"R$ 119,00",C044,Larissa Barros
+V00289,06/07/2026,Desing de Sobrancelha,Sob.,45.00,C024,Yasmin Araújo
+V00290,07/07/2026,Design de sobrancelha,Sobrancelha,45.00 ,C009, Isabela Santos
+V00291 ,07-07-2026,ALONGAMENTO EM GEL,Mão,205.00,C007,Amanda A.
+V0292,2026-07-07,Remoção de Gel/Fibra,mao,R$45,C119,não anotou
+V00293,07/07/2026,Design de sobrancelha,SOBRANCELHA,45.00,C026,Helena S.
+V00294,2026-07-07,Design com Henna,sobrancelhas,51 reais,C044,Larissa Barros
+V00295,07/07/2026,nail arte,MÃO,,C055,Débora Barros
+V00296,07/07/2026,BANHO DE GEL,Mão,,C026,Helena S.
+V00297,07/07/2026,design sobrancelha,Sobrancelha,"R$38,25",C035,RAQUEL FERNANDES
+V00298,08/07/2026,manicure,Mão,35.00,C081,Isabela Mendes
+V00299,8/7/2026,Banho gel,Mão,0,C009,
+V00300,08/07/2026,Pedicure simples,Pé,45.00,C059,Yasmin Santos
+V00301,08/07/2026,manicure simpres,,35.00,C111,?
+V00302,08/07/2026,Alongamento em Gel,Mão,"R$ 210,00",C119,cliente nova
+V00303,08/07/2026,Blindagem de Unhas,Mãos,90.00,C070,Beatriz
+V00304,08/07/26,Manicure  Simples,MÃO,"R$ 35,00",C109,Yasmin Pereira
+V00305,2026-07-09,ESMALTAÇÃO GEL PÉS,Pe,90.00,C049,Tatiana Freitas
+V00306,09/07/2026,spa pés,Pés,95.00 ,C117,Tatiana Lima 
+V00307,09/07/2026,Pedicure simples,Pé,45.00,C073,PAULA GOMES
+V00308,09/07/26,Fibra de Vidro,Mão,,C018,Paula Nascimento
+V00309,09/07/2026,MANUTENÇÃO DE FIBRA,Mão,120,C077,Juliana Moreira
+V00310,09/07/26,Nail Art,Mãos,50.00,C120,Larissa Souza
+V00006,2026-06-09,Pedicure  Simples,Pé,65.00,C119,Renata Fernandes
+V00312,09/07/2026,Design com Henna,SOBRANCELHA,"R$ 51,00",C060,Beatriz Santos
+V00313,09/07/2026,Esmaltação em Gel nos Pés,PÉ,"R$ 80,00",C094,MARIANA SOUZA
+V00314,09/07/2026,Banho de Gel,MÃO,,C024,
+V00315,09/07/2026,ESMALTAÇÃO EM GEL,Mão,70.00,C049,Tatiana  Freitas
+V00316,semana passada,design sobrancelha,sobrancelhas,45.00 ,C030,Vanessa Martins
+V00317,10/07/2026,pedicure,Pe,45.00,C062,Juliana Rodrigues
+V00318,2026-07-10,Design com Henna,Sobrancelha,R$60,C009,ISABELA SANTOS
+V00319,ontem,SPA DAS MÃOS,Mãos,65 reais,C056,Tatiana Alves
+V00320,10/07/2026,Esmaltacao em gel,Mão,"59,50",C043,Helena Nascimento
+V00321,10/07/2026,spa dos pes,Pé,95.00,C048,Sabrina Nascimento
+V00322,10/07/2026,ESMALTAÇÃO GEL PÉS,pe,,C026,Helena Souza
+V00323,10/07/2026,Brow Lamination,Sobrancelha,117,C007,AMANDA ALVES
+V00324,10/07/2026,banho de jel,mao,R$110,C024,Yasmin A.
+V00325,2026-07-10,Micropigmentação,Sobrancelha,"R$ 660,00",C071,NATÁLIA ALVES
+V00326,10/07/2026,Esmaltação em Gel nos Pés,pe,"R$ 68,00",C076,Mariana Rocha
+V00239,01/07/26,Design com Henna,Sob.,R$75,,Carolina Alves
+V00328,10/07/2026,pedicure simpres,PÉ,45.00,C024,Yasmin Araújo
+V00347,13-07-2026,Manicure Simples,Mao,35.00,C069,Carolina Pereira
+V00330,10/07/26,MANICURE,,35.00,C117,Tatiana Lima
+V00331,10-07-2026,Fibra de Vidro,Mão,180.00,C079,Camila Barros
+V00332,11-07-2026,banho de gel,Mão,R$110,C031,natália souza
+V00333,11/07/2026,,Mão,50.00,C092,Amanda Teixeira
+V00334,2026-07-11,Nail Art,Mão,42.50,C047,Gabriela Rodrigues
+V00335,11/07/2026,Pedicure com Podologia,Pe,120.00,C111,LUANA ALVES
+V00336,11/7/2026,Manutenção de Fibra,,120.00,C077,Juliana Moreira
+V00337,11/07/2026,Alongamento em Gel,Mão,"R$161,50",C031,Natália Souza
+V00338,11/7/2026,MICROPIGMENTAÇÃO,Sobrancelha,"R$ 650,00",C111,Luana Alves
+V00339,2026-07-11,Design + henna,sobrancelha,60.00,C104,Beatriz Monteiro
+V00340,11/07/2026,Esmaltação em Gel,Mão,70.00,C024,Yasmin Araújo 
+V00341,11/07/26,Design com Henna,,51,C068,Larissa
+V00342,2026-07-11,Remoção de gel,Mao,45.00,C118,Helena Freitas
+V00343,sab,Manicure simples,Mãos,35.00,C068,Larissa Pereira
+V00344,11/07/2026,Spa das Mãos,Mão,"R$ 65,00",C074,
+V00345,11/07/2026,Design + henna,sobrancelha,60.00,C096,Aline Pereira 
+V00346,11/07/2026,Blindagem de Unhas,mão,pago,C078,Marie Souza
+V00329,10/07/2026,Banho gel,Mão,"R$ 99,00",C115,Yasmin Teixeira
+V00348,13/7/2026,tintura sob.,Sobrancelha,36.00,C091,Daniela
+V00834,02/09/2026,Micropigmentação ,Sombrancelha,650.00,C083,Helena M.
+V00350,,Design de Sobrancelha,,45.00,C26,Helena Souza
+V00351,13/07/2026,Manicure simples,Mão,35.00,C020,Yasmin Costa
+V00352,14/7/2026,Remoção de Gel/Fibra,Mao,45,C044,Larissa B.
+V00353,14/07/2026,TINTURA DE SOBRANCELHA,Sobrancelha,40,C096,Aline Pereira
+V00354,2026-07-14,Design de Sobrancelha,Sombrancelha,45.00,C073,Paula Gomes
+V00355,14/07/26,Design de Sobrancelha,Sobrancelha,?,c050,Renata Oliveira
+V00356,14/07/2026,PEDICURE,Pé,45.00,C103,Amanda Lima
+V00357,14/07/2026,Manicure Simples,Mão,?,C064,Amanda Cardoso
+V00358,15/07/2026,DESIGN DE SOBRANCELHA,Sobrancelha,45,C079,Camila Barros
+V00359,15/07,Esmaltação em Gel,Mãos,70.00,85,Carolina Alves
+V00360,2026-07-15,Esmaltação em Gél,MÃO,63.00,C091,Daniela Gomes
+V00237,01/07/2026,Remoção de Gel/Fibra,Mão,,C097,GABRIELA MOREIRA
+V00362,15 jul 2026,Fibra de Vidro,Mão,160.00,C068,Larissa Pereira
+V00363,15/07/2026,Design + henna,,"60,00",c096,Aline Pereira
+V00364,15/07/26,Pedicure Simples,Pe,45.00,C120,Larissa Souza
+V00365,15/07/2026,Micro pigmentação,SOBRANCELHA,"R$ 650,00",C062,JULIANA RODRIGUES
+V00366,15 jul 2026,Spa dos Pés,Pé,R$95,C111, Luana Alves
+V00367,15/07/26,alongamento em gél,Mão,190.00,C067,Helena Barros
+V00368,15/07/2026,BANHO DE GEL,,110 reais,C117,tatiana lima
+V00369,16/7/2026,Spa das Mãos,Mão,65.00,C065,Eduarda Rodrigues 
+V00370,16/07/26,pedicure podologia,Pés,120 reais,C038,Maria F.
+V00249,02/07/2026,blindagem de unha,Mão,90.00,46,patrícia fernandes
+V00372,16/07/2026,Esmaltação em Gel,Mão,"R$ 85,00",C007,Amanda Alves
+V00373,16/07/2026,ESMALTAÇÃO GEL PÉS,,80.00,C097,Gabriela Moreira
+V00374,16/7/2026,Alongamento em Gel,Mão,190,C077,Juliana Moreira
+V00375,16/07/2026,fibra de vidro pé,Pé,126.00,C030,Vanessa Martins
+V00376,16/07/2026,ESMALTAÇÃO GEL PÉS,Pé,"80,00",C007,Amanda Alves
+V00377,16/07/2026,Manicure Simples,Mãos,31.50,C100, Raquel Araújo
+V00378,16/07/2026,blindagem,Mão,R$90,C117,
+V00379,17/07/2026,Esmaltacao em gel,,70 reais,C118,Helena Freitas 
+V00380,17/07/26,Brow Laminação,Sobrancelha,"130,00",C012,Mariana Mendes
+V00381,,pedicure podologia,PÉ,,C117,Tatiana Lima
+V00382,17/07/2026,Design com Hena,Sobrancelha,"60,00",,Yasmin Araújo
+V00383,17/07/2026,Blindagem de Unhas,Mão,90.00 ,C068,Larissa Pereira
+V00384,17/07,Brow Lamination,,117.00,C111,Luana Alves
+V00385,2026-07-17,brow lamination,Sobrancelha,130.00 ,C045,Letícia Fernandes
+V00386,17/07/2026,Pedicure Simples,Pé,"R$38,25",112,PATRÍCIA NASCIMENTO
+V01368,,Spa dos Pés,Pé,95.00 ,C118,Helena Freitas
+V00388,2026-07-17,gel pé,pé,68.00 ,C095,priscila barros
+V00389,17/07/2026,Design de sobrancelha,Sobrancelha,45.00,C078,Maria Souza
+V00390,18/07/2026,Design de sobrancelha,Sobrancelha,40.50,C070,Beatriz Teixeira
+V00391,18/07/2026,Gel mão,Mão,"R$ 70,00",,Tatiana Gomes
+V01153,03/10/2026,Remoção de gel,Mão,"R$ 38,25",C043,Helena
+V00393,18/7/2026,BANHO DE GEL,mão,"93,5",C096,Aline Pereira
+V00394,18/07/2026,Spa dos pés,pé,80.75,C009,Isabela
+V00591,08-08-2026,remoção fibra,Mão,pago,C007,Amanda Alves
+V00396,18/07,Design de Sobrancelha,Sombrancelha,,C093,Carolina Ribeiro
+V00397,18/07/2026,manutencao de fibra,Mãos,,c028,Raquel Nascimento
+V00398,18/07/2026,NailArt,MÃO,50.00,C119,Renata Fernandes
+V00399,18/07/2026,laminação de sobrancelha,SOBRANCELHA,130.00,C097,Gabriela M.
+V00400,18/07/2026,,sobrancelha,45.00,c091,Daniela Gomes
+V00401,18/07/2026,pedicure simpres,Pé,"45,00",C072,Carolina Teixeira
+V00402,2026-07-18,esmalt. gel,Mão,70.00 ,C107,Letícia Oliveira
+V00403,2026-07-18,Pedicure Simples,pé,45,C024,Yasmin Araújo
+V00404,18/07/26,Spa dos Pés,Pé,R$95,C095,priscila barros
+V00822,01/09/2026,Fibra de Vidro,Mão,160.00,C083,Helena Mendes
+V00735,,Design com Henna,Sobrancelha,"R$ 70,00",,Patrícia Alves
+V00407,18/07/2026,pedi + podologia,Pé,120.00,C054,Patrícia Martins
+V00408,18/07/2026,Pedicure simples,Pé,55.00,C007,Amanda Alves
+V00409,18/07/2026,brow lamination,Sombrancelha,145.00,,Isabela  Santos
+V00410,18/07/2026,Esmaltação em Gel,Mão,70.00,C020,Yasmin C.
+V00411,20/07/2026,Retoque micro,Sobrancelha,250.00,C050,Renata Oliveira
+V00412,20/07/2026,laminação de sobrancelha,Sobrancelha,117.00,C051,Raquel Barros
+V00413,20.07.2026,Esmaltação em Gel nos Pés,Pé,80.00 ,C049,Tatiana Freitas
+V00414,21/07/2026,Fibra de Vidro,Mão,"R$ 136,00",C002,Ana Teixeira
+V00415,21/07/2026,nail arte,,50.00,C095,Priscila Barros
+V00416,21/07/2026,fibra d vidro,Mão,160.00,C062,Juliana Rodrigues
+V00417,21/07/2026,Design + henna,,51.00,C099,Débora Silva 
+V00418,21-07-2026,Pedicure Simples,Pés,45.00,C117,Tatiana L.
+V00419,21/07/2026,Manicure  Simples,Mão,35.00,C081,Isabela Mendes
+V00420,22/07/2026,Design com Henna,Sombrancelha,51.00,C031,Natália Souza
+V00047,12/6/2026,Brow Lamination,Sobrancelha,"R$110,50",C19,BRUNA SILVA
+V00422,22/07/2026,TINTURA DE SOBRANCELHA,,"40,00",C030, Vanessa Martins
+V00423,22/07/26,Pedicure simples,Pé,45.00,C100,Raquel Araújo
+V00424,22/07/2026,Design com Hena,sobrancelha,60.00,C119,renata fernandes
+v00425,22/07/2026,ALONGAMENTO EM GEL,mao,?,C077,Juliana Moreira
+V00426,22/7/2026,Esmaltacao em gel,Mão,"R$ 85,00",C090,Eduarda
+V00427,22/07/2026,micro,sobrancelhas,650,C89,Yasoin Barros
+V00428,22/07/26,Blindagem de Unhas,mao,"R$ 90,00",,Eduarda Nascimento
+V00429,23/07/2026,banho de gel,Mão,"R$ 110,00",C094,MARIANA SOUZA
+V00430,23/07/2026,Pedicure simples,Pé,-45.00,C118,Helena Freitas
+V00431,23/07/2026,Fibra de Vidro,Mão,160.00,0000,gabriela fernandes
+V00432,23/07/2026,design c/ henna,Sobrancelha,R$60,,ana alves
+V00433,23/07/2026,Alongamento em Gel,Mão,"190,00",C089,Yasmin Barros
+V00434,2026-07-23,ESMALTAÇÃO EM GEL,Mãos,70.00,c098,yasmin ribeiro
+V00435,23/07/2026,Spa das Mãos,Mão,65.00 ,C111,Luana Alves
+V00436,24/07/2026,manicure,Mão,35.00,C117,TATIANA LIMA
+V00437,24/07/2026,tintura sobrancelha,Sobrancelha,40.00,C065,Eduarda Rodrigues
+V00438,24/07/26,FIBRA DE VIDRO,MÃO,"160,00",C114,Débora
+V00439,2026-07-24,manutenção de fibra,Mão,120,c074,Amanda Monteiro
+V00440,24/07/2026,Remoção de Gel/Fibra,Mão,38.25,C068,Larissa Pereira
+V00441,24/07/2026,Design de sobrancelha,sobrancelhas,R$45,C043,helena nascimento
+V00442,24/07/2026,Manicure Simples,Mão,"55,00",C111,Luana Alves
+V00443,24-07-2026,laminação de sobrancelha,sobrancelha,130.00,C080,Patrícia Freitas
+V01233,12/10/2026,Alongamento em Gel,Mãos,190,C033,Juliana Alves
+V00445,24/7/2026,Esmaltação em Gel nos Pés,Pé,"R$ 80,00",C091,Daniela Gomes
+V00446,24/07/26,retoque de micropigmentacao,Sobrancelha,R$250,C088,Yasmin Nascimento
+V00447,2026-07-24,DESIGN DE SOBRANCELHA,Sobrancelha,45.00,C024,Yasmin Araujo
+V00448,24/07/2026,BROW LAMINATION,Sobrancelha,1400.00,74,Amanda Monteiro
+V00449,24/07/2026,DESIGN DE SOBRANCELHA,Sob.,55.00,C009,asabela Santos
+V00450,24/07/2026,Blindagem de Unhas,Mão,"R$ 90,00",c109,Yasmin Pereira
+V00451,25/07/2026,Manutenção de Fibra,Mão,-120.00,C083,Helena Mendes
+V00452,25/07/2026,SPA DAS MÃOS,mão,55.25,C067,Helena Barros 
+V00453,,mani simples,Mão,35.00,c073,Paula Gomes
+V00454,25/7/2026,Manicure Simples,Mão,35 reais,C104,Beatriz Monteiro
+V00455,25/07/2026,BROW LAMINATION,Sobrancelha,117.00 ,,Beatriz Martins
+V00456,25/07/2026,fibra d vidro,Mão,R$160,C83, Helena Mendes
+V00457,25/07/26,design sobrancelha,sobrancelha,45.00,c009,Isabela Santos
+V00458,25/07/2026,FIBRA DE VIDRO,Mão,160,c094,Mariana Sorza
+V00459,25/07/2026,manicure,Mao,"50,00",c119, Renata Fernandes
+V00460,25/07/2026,Manutenção de Fibra,Mão,"108,00",C076,Mariana Rocha
+V00461,25/07/2026,Spa dos Pés,PÉ,95.00,C010,Ana
+V00462,25/07/2026,BANHO DE GEL,Mão,"R$ 110,00",C119,Renata F.
+V00463,25/7/2026,Brow Laminação,Sobrancelha,"130,00",C029,Bruna Santos
+V00464,25/7/2026,pedicure,Pé,45,C035,Raquel Fernandes
+V00465,25/07/26,alongamento gel,Mãos,,C075,Helena Fernandes
+V00466,25/07/26,Design com Henna,Sobrancelha,60.00,,fulana
+V00467,25/07/2026,Design de sobrancelha,Sombrancelha,45.00,C106,Vanessa Rocha
+V00468,25/07/2026,Pedicure  Simples,pé,45.00,C078,Maria Souza
+V00469,25/07/2026,Pedicure Simples,pe,45.00,C052,Patrícia Alves
+V00470,25/07/2026,Spa dos pés,Pé,95 reais,C-009, Isabela Santos
+V00471,27/07/2026,mani simples,Mão,?,C030,Vanessa Martins
+V00472,27/07/2026,Retoque de Micropigmentação,sobrancelha,"R$ 250,00",C043,Helena Nascimento 
+V00473,27/07/26,Nail Art,Mão,"R$ 50,00",C028,raquel nascimento
+V00474,27/07/2026,Esmaltação em Gel,Mão,"R$ 70,00",C080,Patrícia Freitas
+V00475,27 jul 2026,along. gel,Mão,"R$ 161,50",C031,Natália Souza
+V00476,27/07/2026,Esmaltação em Gel,Mão,70.00,c094, Mariana Souza
+V00477,28/07/26,Manicure  Simples,Mão,"35,00",,Daniela Oliveira
+V00478,2026-07-28,Esmaltação em Gel,mão,70.00,C026,HELENA SOUZA
+V00479,28/07/2026,Blindagem de Unhas,Mão,110.00,C006,Sabrina Teixeira
+V00480,28/07/2026,Desing de Sobrancelha,Sobrancelha,"38,2",C111,Luana Alves
+V00481,28/07/2026,Manutenção de Fibra,,"R$ 120,00",,Ana Oliveira
+V00482 ,28/07/2026,Tintura de Sobrancelha,sobrancelha,40.00,C079,Camila Barros 
+V00483,2026-07-28,esmalt. gel,mao,85 reais,C039,Beatriz Moreira
+V00484,28/07/2026,Alongamento em gel,Mão,190.00,C039,Beatriz Moreira
+V00485,28/07/2026,micropigmentacao,Sob.,650 reais,C095,Priscila Barros
+V00486,29/07/2026,Nail Art,Mão,42.50 ,C020,yasmin costa
+V00487,29-07-2026,banho de jel,Mão,110.00,C083,Helena Mendes
+V00488,29/07/2026,banho de jel,,"R$ 110,00",C104,Beatriz Monteiro
+V00489,29/07/2026,esmalt. gel,mão,"70,00",C043,Helena Nascimento
+V00490,29/07/2026,BANHO DE GEL,mão,fiado,C118,HELENA FREITAS
+V00491,2026-07-29,spa dos pes,PÉ,95.00,C067,Helena Barros
+V00492,29/07/2026,manutencao de fibra,Mão,120.00 ,C104,Beatriz Monteiro
+V00803,2026-08-29,design sobrancelha,,"45,00",C114,Débora  Alves
+V00494,29/07/2026,Pedicure Simples,,45.00,C117, Tatiana Lima
+V00495,2026-07-29,unha decorada,Mão,"R$ 50,00",C38,Maria Freitas
+V00496,29/07/2026,design de sombrancelha,Sobrancelha,R$45,C56,Tatiana Alves 
+V00497,30/07/2026,Pedicure com Podologia,PÉ,102.00,c101,Luana S.
+V00498,30/07/2026,Pedicure Simples,Pé,?,C074,Amanda Monteiro
+V00499,30.07.2026,blindagem,MÃO,"R$ 90,00",C006,Sabrina Teixeira
+V00500,30/07/26,Design de sobrancelha,SOBRANCELHA,"R$ 45,00",c081,Isabela Mendes
+V00501,30/07/26,Fibra de Vidro,,"R$ 160,00",C089,Yasmin Barros
+V00502,30-07-2026,Pedicure Simples,Pé,45.00 ,C088,Yasmin  Nascimento
+V00503,30/07/2026,banho de gel,mão,99.00,C103,Amanda rima
+V00504,30/07/2026,Alongamento em Gel,mao,190.00,C069,carolina pereira
+V00505,30 jul 2026,Pedicure  Simples,Pé,"45,00",C060,Beatriz Santos
+V00506,30/07/2026,Pedicure Simples,Pés,R$55,C068,Larissa Pereira
+V00507,30/07/2026,Alongamento em Gel,Mãos,R$171,C114,Débora Alves
+V00508,31/07/2026,manutencao de fibra,Pé,"120,00",C047,Gabriela Rodrigues
+V00509,31/07/2026,Manutenção fibra,Mão,"120,00",,ALINE CARDOSO
+V00510,31/07/2026,Manicure Simples,Mão,50,C7,Amanda Alves
+V00511,31/07/2026,Esmaltação em Gel nos Pés,,"R$ 80,00",C090,Eduarda Souza
+V00512,31/07/2026,Fibra de Vidro,MÃO,160.00,C024,Yasmin
+V00513,2026-07-31,Micropigmentação,Sombrancelha,"650,00",C029,Bruna Santos
+V00514,31/07/2026,esmaltação gel pé,pe,"R$ 72,00",C059,Yasmin Santos
+V00020,,Brow Lamination,Sobrancelha,R$130,C100,Raquel Araujo
+V00516,31.07.2026,Fibra de Vidro,Mão,170.00,C097,Gabriela Moreira
+V00517,31/07/2026,Design de Sobrancelha,sobrancelhas,"45,00",C074,Amanda Monteiro 
+V00518,31/07/26,ESMALTAÇÃO EM GEL,Mão,"R$ 70,00",C089,YASMIN BARROS
+V00519,31/07/26,Banho de Gel,Mão,110.00,C052,Patrícia Alves
+V00520,31/07/2026,Manutenção de Fibra,Mão,"R$ 120,00",c062,Juliana Rodrigues
+V00521,31/07/2026,Design de Sobrancelha,Sobrancelha,"45,00",C114,Débora Alves
+V00522,31/07/2026,banho de jel,Mao,"93,50",C030,Vanessa Martins
+V00523,31/07/2026,spa dos pes,Pé,R$95,C069,Carolina Pereira
+V00524,31/07/2026,manutenção de fibra,mao,120.00,C026,Helena S.
+V00525,01/08/2026,Pedicure simples,Pé,38.25,C067,Helena B.
+V00526,01/08/2026,Design de Sobrancelha,Sob.,-45.00,C083,Helena  Mendes
+V00527,01/08/2026,Spa das mãos,Mão,R$65,0000,helena souza
+V00528,01/08/2026,Esmaltacao em gel nos pes,Pé,80.00,C056,TATIANA ALVES
+V00529,01/08/2026,unha decorada,mão,50 reais,C024,Yasmin Araújo
+V00530,01/08/2026,Fibra de Vidro,MÃO,160.00,C006,Sabrina
+V00531,01/08/2026,design de sombrancelha,Sob.,45.00,C078,Maria Souza
+V00532,2026-08-01,remoção fibra,Mão,"45,00",C079,Camila Barros
+V00533,01/08/2026,Tintura de Sobrancelha,SOBRANCELHA,"R$ 40,00",C074,
+V00534,01/08/2026,Nail Art,Mão,50 reais,C27,Gabriela Fernandes
+V00535,01/08/2026,Esmaltação em Gel nos Pés,Pé,95.00,C031,Natália Souza
+V00536,2026-08-01,Manutenção de Fibra,,120.00,C104,beatriz monteiro
+V00537,01/08/26,Design de Sobrancelha,Sombrancelha,45 reais,C030,Vanessa Martins
+V00538,04/08/2026,gel nos pés,pé,72.00,C024,Yasmin Araújo
+V00539,04/08/26,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C104,Beatriz Monteiro
+V00540,04/08/2026,pedi simples,PÉ,45.00,C024,Yasmin Araújo
+V00541,4 ago 2026,Pedicure simples,pé,450.00,C117,Tatiana Lima 
+V00542,04/08/2026,Desing de Sobrancelha,,45.00,C020,Yasmin Costa
+V00543,04/08/2026,Manicure Simples,Mão,"R$ 35,00",C036,Paula R.
+V00544,04/08/2026,Esmaltação em Gel,Mão,70.00,C022,Eduarda Nasaimento
+V00545,05/08/2026,Design de Sobrancelha,sobrancelha,"R$ 38,25",,Patrícia Martins
+V00546,05/08/2026,Esmaltação em Gel nos Pés,Pés,72.00,C050,Renata Oliveira
+V00547,05/08/26,blindagem,Mão,"R$ 90,00",C097,Gabriela Moreira
+V00548,05/08/26,Nail Art,MÃO,50,C067,Helena B.
+V00549,05/08/2026,Design com Henna,Sob.,"60,00",C013,ana alves
+V00550,05/08/2026,Spa dos pés,PÉ,"R$ 95,00",C-109,Yasmin
+V00551,05/08/26,retoque micropigmentação,Sombrancelha,250.00,c107,Letícia Oliveira
+V00552,05/08/26,along. gel,mao,"R$ 161,50",C76,Mariana Rocha
+V00553,05/08/2026,Desing de Sobrancelha,Sobrancelha,"65,00",C112,PATRÍCIA NASCIMENTO
+V00554,2026-08-05,Desing de Sobrancelha,sobrancelha,40.50,62,Juliana
+V00555,5/8/2026,Nail art,Mãos,50.00,C001,Renata Souza
+V00556,5/8/2026,SPA DOS PÉS,pe,95.00,C019,Bruna Silva
+V00557,05/08/2026,Brow Lamination,SOBRANCELHA,R$130,C036,Paula
+V00558,06/08/2026,Esmaltação em Gél,Mão,"R$ 70,00",C054,Patricia Martins
+V00559,2026-08-06,Fibra de Vidor,Mãos,175.00,C088,yasmin nascimento
+V00560,06/08/2026,MANICURE,Pé,35 reais,C081,isabela mendes
+V00561,06/08,Manicure simples,Mão,"R$ 29,75",C048,Sabrina
+V00562,06/08/2026,SPA DOS PÉS,Pé,105.00,C65,Eduarda Rodrigues
+V00563,06/08/2026,Manicure Simples,mao,R$35,C050,Renata Oliveira
+V00564,06/08/2026,Design de sobrancelha,Sob.,45,C111, Luana Alves
+V00062,13/06/2026,Brow Lamination,sobrancelhas,130,C119,Renata Fernandes
+V00566,07/08/2026,manutencao de fibra,Mão,120 reais,C027,Gabriela Fernandes
+V00567,07/08/2026,Pedicure Simples,Pé,45,C59,Yasmin Santos
+V00568,2026-08-07,Esmaltação em Gél,mao,"R$ 70,00",,Bruna Silva
+V00569,07/08/2026,Blindagem de Unhas,mão,"R$ 90,00",C102,Fernanda Fernandes
+V01579,14/11/26,Pedicure Simples,Pé,45,C038,maria freitas
+V00571,7/8/2026,micropigmetação,Sobrancelha,"R$ 650,00",C006,Sabrina Teixeira
+V00572,07/08/2026,fibra,Pé,"R$ 160,00",C081,isabela mendes
+V00573,2026-08-07,Esmaltação em Gel nos Pés,,"80,00",C100,Raquel Araújo
+V00574,07/08/26,manutenção de fibra,MÃO,"130,00",C30,Vanessa Martins
+V00575,7 ago 2026,TINTURA DE SOBRANCELHA,Sobrancelha,34.00,C116,Tatiana
+V00576,07/08/2026,Manutenção de Fibra,Mão,120 reais,C091,Daniela Gomes
+V00577,07-08-2026,Desing de Sobrancelha,sobrancelha,38.25,C005,Vanessa Souza
+V00578,2026-08-07,Fibra de Vidro,MÃO,160.00,c115,Yasmin Teixeira
+V00579,07/08/2026,alongamento gel,Mão,"R$ 190,00",C095,Priscila
+V00580,07/08/2026,blindagem,Mao,0,C088,
+V00193,26/06/2026,blindagem,mão,76.50,18,Paula Nascimento 
+V01230,10/10/2026,PEDICURE,Pé,45.00,C-079, Camila Barros
+V00583,08/08/26,BANHO DE GEL,Mão,110.00,C059,Yasmin S.
+V00584,2026-08-08,Fibra de Vidro,Mao,R$144,C115,não anotou
+V00585,08.08.2026,banho de gel,mao,110.00,C096,ALINE PEREIRA
+V00586,08/08/2026,Spa dos Pés,Pé,95.00 ,,Mariana Souza
+V00587,08/08/26,Remoção de gel,Mãos,45.00,C100,Raquel Araújo
+V00981,17/09/2026,banho de jel,Mão,"110,00",C031,Natália Souza
+V00589,08/08/2026,Design de Sobrancelha,sobrancelhas,45,c006,Sabrina
+V00590,08/08/2026,Manicure simples,mão,50.00,C094,Mariana Souza
+V00395,18/07/2026,Esmaltacao em gel,Mão,R$70,C091,Daniela Gomes
+V00592,08/08/2026,Esmaltação em Gel,Mão,70.00,C100,RAQUEL ARAÚJO
+V00593,08/08/2026,esmalt. gel,Mão,63.00,c096,Aline Pereira 
+V00594,08-08-2026,Fibra de Vidor,mão,"R$ 160,00",C063,Débora Monteiro
+V00595,08.08.2026,Brow Lamination,Sob.,130,C110,Camila Freitas
+V00596,08.08.2026,Fibra de vidro nos pés,Pé,140.00,C058,Eduarda Moreira
+V00597,08/08/2026,podologia,PÉ,102.00,C036,PAULA RODRIGUES
+V00598,sab,esmaltação gel,Mão,"R$ 63,00",C089,Yasmin
+V00599,10/08/2026,design sobrancelha,Sobrancelha,"R$ 60,00",,Renata Fernandes
+V00600,10/08/2026,design c/ henna,Sobrancelha,R$75,C100,Raquel Araújo
+V00601,10/08/2026,MANICURE,,"R$ 35,00",c027,GABRIELA FERNANDES
+V00602,10/08/2026,esmaltação gel pé,Pé,0,C062,Juliana Rodrigues
+V00603,11/08/2026,Design com Henna,sobrancelhas,75.00,C097,Gabriela M.
+V00604,11/08/2026,manicure simpres,Mãos,"R$ 35,00",C74,Amanda Monteiro
+V00605,11/08/2026,manicure,,35,C045,Letícia F.
+V00606,11/08/26,fibra de vidro pé,Pés,"R$ 140,00",C040,Daniela Oliveira
+V00607,11/08/2026,blindagem,,R$90,c118,Helena Freitas
+V00608,11/08/2026,Alongamento em Gel,mão,190.00,c007,Amanda
+V00609,11/8/2026,Blindagem de Unhas,MÃO,0,C112,Patrícia Nascimento
+V00610,11/08/26,PEDICURE,Sobrancelha,"45,00",C069,Carolina Pereira
+V00611,11/8/2026,Pedicure Simples,,"R$ 45,00",C009,Isabela Santos
+V00612,12/08/2026,alongamento gel,Pé,190,C109,yasmin pereira
+V00613,12/08/2026,Desing de Sobrancelha,Sobrancelha,45.00,C043,Helena Nascimento
+V00614,12/08/2026,Micro pigmentação,Sobrancelha,"650,00",C020,Yasmin Costa
+V00615,12/08/2026,manicure,Mão,35,C061,Bruna Araújo
+V00616,12/08/2026,Manutenção de Fibra,Mão,"120,00",C100,Raquel Araújo
+V00617,12/08/2026,Design + henna,Sobrancelha,"R$ 60,00",C012,Mariana Mendes
+V00618,12/08/26,Spa dos Pés,Pé,95.00,C081,Isabela Mendes
+V00619,12/08/2026,Gel mão,Mão,70.00,C094,Mariana Souza
+V00620,12/08/2026,MANICURE,Mão,"35,00",C039,Beatriz Moreira
+V00621,13.08.2026,pedicure simpres,Pé,"40,50",C076,Mariana Rocha
+V00622,13.08.2026,Design de Sobrancelha,Sobrancelha,"R$ 40,50",C-021,Tatiana Gomes
+V00623,13/08/2026,Gel mão,Mão,"R$ 70,00",C107,Letícia O.
+V00624,2026-08-13,ESMALTAÇÃO GEL PÉS,Pé,"80,00",C080,
+V00625,13.08.2026,Manicure Simples,Mão,R$35,C009,Isabela Santos
+V00626,13/08/26,Esmaltação em Gel,Mao,R$70,C114,Débora Alves
+V00627,13/08/2026,mani simples,Mão,"R$ 35,00",C-062,juliana rodrigues
+V00628,13-08-2026,Design de Sobrancelha,Sobrancelha,38.25,C054,Patrícia Martins
+V00629,13/08/2026,esmalt. gel,mao,,c027,Gabriela Fernandes
+V00630,13/08/2026,Design com Henna,sobrancelha,60 reais,C006, Sabrina Teixeira
+V00631,13/08/26,alongamento em gél,Mão,205.00,c057,beatriz freitas
+V00173,25/06/2026,Manicure Simples,Mão,"R$ 35,00",C074,Amanda Monteiro
+V00633,13/08/2026,Fibra de Vidro,,R$175,C120,Larissa Souza
+V00634,13/08/2026,Design de sobrancelha,SOBRANCELHA,"45,00",49,Tatiana Freitas
+V00635,2026-08-13,BROW LAMINATION,Sobrancelha,130.00,C068,Larissa Pereira 
+V00636,2026-08-14,banho de jel,Mão,"110,00",C028,RAQUEL NASCIMENTO
+V00637,14/08/2026,Manicure Simples,mão,R$35,C119,Renata Fernandes
+V00638,14/08/2026,Tintura de Sobrancelha,Sobrancelha,36.00,C119,Renata Fernandes
+V00639,14/08/26,Alongamento em gel,Mão,"R$ 200,00",C104,Beatriz Monteiro 
+V00640,14/08/2026,pedicure simpres,,45.00,C119,Renata F.
+V00641,14/08/2026,Tintura de Sobrancelha,,40.00,C024,Yasmin Araújo
+V00642,14/08/2026,Fibra de Vidro nos Pés,Pé,"R$ 140,00",C049, Tatiana Freitas
+V00643,14-08-2026,manutenção de fibra,Mão,R$108,C078,Maria Souza
+V00644,14/08/2026,design sobrancelha,Sobrancelha,45 reais,C104,Beatriz Monteiro
+V00645,14/08/2026,esmaltação gel,,63.00,C006,Sabrina Teixeira
+V00646,2026-08-14,Manicure  Simples,Mao,"R$ 35,00",,Eduarda Rodrigues
+V00647,14/08/2026,Design de Sobrancelha,Sobrancelha,"R$ 45,00",,Gabriela Rodrigues
+V00648,2026-08-14,Design com Hena,Sobrancelha,"54,00",C008,JULIANA MONTEIRO
+V00649,2026-08-15,Design com Henna,Sobrancelha,"R$ 60,00",c118,Helena Freitas
+V00650,15/08/2026,blindagem,Mão,90.00,C015,Renata Cardoso
+V00651,15/08/2026,esmalt. gel,mão,?,C117,Tatiana Lima
+V00652,semana passada,ESMALTAÇÃO GEL PÉS,,80.00,C024,yasmin araújo
+V0653,15/08/26,brow lamination ,Pé,"R$ 130,00",0000,Raquel Araújo
+V00654,15/08/2026,Gel mão,Mão,70,C039,Beatriz M.
+V00655,15/08/2026,podologia,Pé,120.00,c117,Tatiana Lima
+V00656,15/08/2026,Tintura de Sobrancelha,Sobrancelha,34.00,C118,Helena Freitas
+V00657,15/08/2026,Brow Laminação,Sobrancelha,R$130,C118,Helena Freitas
+V00658,15/08/2026,Brow Lamination,Sobrancelha,"130,00",C021,Tatiana Gomes
+V00659,2026-08-15,Tintura de sobrancelha,Sobrancelha,R$60,C024,Yasmin Araújo
+V00660,15/08/2026,Esmaltação em Gel nos Pés,PÉ,90.00,C096,Aline Pereira
+V00661,15/08/2026,Fibra de Vidro,Mão,R$160,C009,Isabela Santos
+V00662,15/08/2026,MANICURE,mao,"35,00",C052,Patrícia Alves
+V00663,,Design com Henna,SOBRANCELHA,"60,00",C067,Helena Barros
+V00664,15/08/2026,Manicure Simples,Mão,35.00 ,,eduarda rodrigues
+V01795,05/12/2026,manutenção de fibra,Mao,pago,C089,Yasmin
+V00666,15 ago 2026,alongamento em gél,mao,"200,00",C043,Helena N.
+V00667,15/08/2026,Design com Henna,sobrancelha,54.00,C024,Yasmin Araújo
+V00668,17/08/26,Banho de Gel,mão,"R$ 110,00",C119,Renata Fernandes
+V00669,17/08/2026,Nail art,Mão,50.00,C088, Yasmin Nascimento
+V00670,18/08/26,RETOQUE MICRO,,250.00,56,Tatiana Alves
+V00671,18/08/26,Pedicure Simples,pe,"R$ 60,00",C089,Yasmin Barros
+V00672,2026-08-18,Pedicure Simples,pé,45.00,C-109,Yasmin Pereira
+V00673,18/8/2026,Blindagem de Unhas,Mão,90,C038,MARIA FREITAS
+V00674,18/08/2026,Esmaltação em Gel,Mãos,70.00,C006,Sabrina
+V00675,18/08/2026,MANICURE,Mão,35 reais,C109,cliente nova
+V00676,18/08/2026,Spa das Mãos,mão,"55,2",C-089,yasmin barros
+V00677,18/08/2026,ESMALTAÇÃO EM GEL,mao,70.00,C112,Patrícia Nascimento
+V00678,18/08/2026,Alongamento em gel,Mãos,190.00 ,C062,Juliana Rodrigues
+V00679,18/08/2026,Manicure Simples,Mão,50.00,C097,Gabriela Moreira
+V00680,2026-08-18,Design de sobrancelha,Sobrancelha,45 reais,C-057,Beatriz Freitas
+V00681,19/08/2026,Manicure Simples,mão,35.00,C052,Patrícia Alves
+V00682,19/08/2026,Spa dos Pés,Pe,R$95,C117, Tatiana Lima
+V00683,19/08/2026,banho de gel,mao,"R$ 130,00",C054,PATRÍCIA MARTINS
+,19/08/2026,design com henna,Sobrancelha,60.00,C104,Beatriz
+V00685,19-08-2026,Esmaltacao em gel,Mão,70.00,C097,Gabriela Moreira
+V00686,19/08/26,retoque de micropigmentacao,Sobrancelha,"212,50",C104,Beatriz Monteiro
+V00687,19-08-2026,Manicure Simples,Mão,"R$ 35,00",C091,Daniela Gomes
+V00688,19/08/2026,Gel mão,,"70,00",C081,Isabela Mendes
+V00689,2026-08-19,Design de Sobrancelha,Sobrancelha,R$45,C-011,Aline
+V00690,2026-08-19,Design com Henna,Sobrancelha,,C071,Natália Alves
+V00691,19/08/2026,Esmaltação em Gel nos Pés,Pé,"80,00",C071,
+V00692,20/8/2026,DESIGN DE SOBRANCELHA,Sobrancelha,45.00,0000,tatiana lima
+V00693,20/08/2026,Manicure Simples,Mão,"R$ 35,00",C037,Tatiana Oliveira
+V00694,20/8/2026,BLINDAGEM DE UNHAS,Mão,"90,00",C052,Patrícia Alves
+V00695,20/8/2026,Manicure Simples,mão,0,C036,Paula Rodrigues
+V00696,20/08/26,Manicure Simples,Mão,R$35,C112,Patrícia Nascimento
+V00697,20/08/2026,fibra nos pes,Pé,R$155,C114,Débora A.
+V00698,20/08/2026,banho de jel,Mão,110.00,C109,Yasmin Pereira
+V00699,2026-08-20,Retoque de Micropigmentação,SOBRANCELHA,250.00,C028,Raquel Nascimento
+V00700,20/08/2026,design sobrancelha,SOBRANCELHA,45.00,0000,Helena Nascimento
+,20/08/26,manicure simpres,Mão,35.00,C059,YASMIN SANTOS
+V00702,20/08/2026,Spa das Mãos,Mão,75.00,C071,Natália Alves
+V00703,20/08/26,mani simples,Mão,35.00,C094,Mariana Souza
+V01290,17-10-2026,esmalt. gel,Mão,?,C050,renata oliveira
+V00705,21/08/2026,ESMALTAÇÃO EM GEL,mao,63 reais,C007,Amanda
+V00706,21/08/2026,brow lamination ,Sobrancelha,130.00,C094,Mariana Souza
+V00707,21/08/2026,Remoção de Gel/Fibra,Mão,40.50,C087,Fernanda Freitas
+V00178,25/06/2026,micropigmentacao,Sob.,670.00,c039,Beatriz Moreira
+V00709,21/08/2026,Spa das Mãos,mao,65.00,C076,Mariana Rocha
+V00710,2026-08-21,alongamento gel,Mão,171 reais,C107,LETÍCIA OLIVEIRA
+V00711,21/08/2026,Manutenção de Fibra,Mão,,C024,Yasmin Araújo
+V00712,21/08/2026,henna,Sobrancelha,"R$ 60,00",c088,Yasmin N.
+V00713,21/08,BLINDAGEM DE UNHAS,mao,90.00,C006,Sabrina Teixeira
+V00714,21/08/2026,Manicure  Simples,,"R$ 35,00",C114,Débora Alves
+V00715,21/08/26,Manicure simples,Mão,35.00,,Débora Carvalho
+V00716,21/08/2026,Retoque micro,,"250,00",,Yasmin Nascimento
+V00717,21-08-2026,manut. fibra,MÃO,"120,00",C032,Débora Carvalho
+V00718,2026-08-21,Design de Sobrancelha,Sob.,38.25,C054,Patrícia Martins
+V00719,21/8/2026,pedicure,Pé,45,C081,Isabela
+V00720,21/08/2026,Spa das Mãos,Mão,R$65,,Letícia Fernandes
+V00721,2026-08-22,Micropigmentação,Sob.,650,C088,cliente nova
+V00722,,Fibra de Vidro,Mão,160.00,C007,Amanda Alves
+V00723,22/08,BLINDAGEM DE UNHAS,,81.00,C043,Helena  Nascimento
+V00724,22.08.2026,Esmaltação em Gel nos Pés,Pé,80.00,C120,Larissa Souza
+V00725,22/08/2026,MANUTENÇÃO DE FIBRA,Mãos,120.00,C6,Sabrina Teixeira
+V00726,22/08/26,Esmaltação em Gél,Mão,?,C096,Aline Pereira
+V00727,22-08-2026,design sobrancelha,Sobrancelha,"45,00",C114,Débora
+V01171,07-10-2026,NailArt,Mão,R$60,C095,Priscila Barros
+V00729,22/08/2026,Manicure Simples,Mão,35,C019,Bruna S.
+V00730,22/08/2026,Design de Sobrancelha,Sobrancelha,R$45,C026,HELENA SOUZA
+V00731,22/08/2026,Manicure Simples,Mao,R$35,C049,Tatiana Freitas
+V00732,22/08/2026,design sob.,sobrancelhas,R$45,c044,Larissa Barros
+V00733,2026-08-22,design c/ henna,Sobrancelha,60 reais,C062,Juliana  Rodrigues
+V00734,22/08/2026,Micropigmentação,sobrancelha,"R$ 650,00",C009,Isabela S.
+V00406,18/07/26,nail arte,Mão,"R$ 50,00",C007,Amanda Alves
+V00736,22/08/26,Esmaltação em Gel,Mão,700.00,C027,Gabriela Fernandes
+V00737,22/08/2026,Brow Lamination,Sombrancelha,?,C062,Juliana Rodsigues
+V00738,2026-08-22,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C067,helena barros
+V00739,24/08/2026,gel nos pés,Pé,80,C002,ANA TEIXEIRA
+V00740,24/08/2026,Esmaltação em Gél,Mão,"70,00",C098,Yasmin R.
+V00741,24/08/2026,manicure,,35.00,C082,Juliana Carvalho
+V00742 ,24/08/2026,Retoque de Micropigmentação,Sobrancelha,225.00,C052,Patrícia Alves
+V00743,24/08/2026,pedi + podologia,Pé,120,C117,Tatiana Lima
+V00744,24/08/2026,Pedicure Simples,Pé,"R$40,50",C-005,vanessa souza
+V00745,24/08/2026,Fibra vidro,Mão,160.00,C111,Luana Alves
+V00746,24/08/2026,remoção fibra,Mão,"R$ 40,50",C039,Beatriz Moreira 
+V01337,23.10.2026,remoção fibra,Mão,38.25,C058,Eduarda Moreira
+V00748,25/08/2026,Tintura de Sobrancelha,Sobrancelha,40.00,C047,Gabriela Rodrigues
+V00749,25/08/2026,Esmaltação em Gel,mão,70.00,C117,Tatiana Lima
+V00750,25/8/2026,Fibra de Vidor,Mão,144.00,C096,Aline Pereira
+V00751,25/08/26,pedi simples,Mão,"R$ 45,00",C024,Yasmin
+V00752,25/08/2026,manicure simpres,Mão,"35,00",111,Luana Alves
+V00753,25/08/2026,Manicure simples,Mão,35,C120,Larissa Souza
+V00754,semana passada,manicure,,35.00,C93,Carolina Ribeiro
+V00755,26/08/2026,Pedicure Simples,Pé,"45,00",C064,Amanda Cardoso
+V00756,26/08/2026,esmaltação gel pé,PÉ,"R$ 80,00",C039,Beatriz Moreira
+V00757,2026-08-26,along. gel,MÃO,"R$ 171,00",0000,isabela mendes
+V00758,26/8/2026,Remoção de Gel/Fibra,Mão,45.00,C083,
+V00759,26/08/2026,Remoção de Gel/Fibra,Mão,450.00,c082,Juliana Carvalho
+V00760,26/08/2026,Retoque de Micropigmentação,,250.00,C049,Tatiana Freitas
+V00761,26/08/2026,PEDICURE,Pé,R$45,c114,Débora Alves
+V00762,26/8/2026,Fibra de Vidro,Mãos,R$144,C004,Beatriz Pereira
+V01270,16/10/2026,spa dos pes,pé,95,C055,Débora Barros
+V00764,26/08/2026,Design de Sobrancelha,Sobrancelha,"45,00",C009,Isabela Santos
+V00765,26/08/2026,gel pé,Pés,80.00,C062,Juliana Rodrigues
+V00766,26/08/2026,Manicure Simples,Mão,R$35,C104,Beatriz Monteiro
+V00767,26.08.2026,MANUTENÇÃO DE FIBRA,Mão,"R$ 120,00",C090,Eduarda Souza
+V00768,2026-08-26,Design com Henna,Sobrancelha,54.00,C112,PATRÍCIA NASCIMENTO
+V00769,27/08/2026,manut. fibra,Mão,120.00,C059,Yasmin Santos
+V00770,27/08/2026,Manicure simples,Mãos,0,C104,BEATRIZ MONTEIRO
+V00771,27/8/2026,Retoque de Micropigmentação,Sobrancelha,250,C036,Paula  Rodrigues
+V00772,27/08/2026,Desing de Sobrancelha,Sobrancelha,"45,00",C088,Yasmin Nascimento
+V00773,27/08/2026,spa dos pes,Pe,"95,00",C007,
+V00774,27/08/2026,Blindagem de unhas,Mão,90.00,C081,ISABELA MENDES
+V00775,27/08/2026,Esmaltação em Gel,Mão,-90.00,C052, Patrícia Alves
+,27/08/26,Design com Henna,,"R$ 60,00",C096,Aline Pereira
+V00777,27/08/2026,Spa das Mãos,Mão,"R$ 85,00",C112,Patrícia Nascimento
+V00778,ontem,Banho de Gel,Mão,"110,00",C094,Mariana S.
+V00779,28/08/2026,Pedicure Simples,pé,45,c078,Maria
+V00780 ,28/08/2026,Banho de Gel,Mão,130.00,C071,Natália Alves
+V00978,17/09/2026,blindagem,Mão,90.00,C014,Aline Cardoso
+V00782,28/08/2026,Esmaltação em Gel,MÃO,70.00,C107,Letícia Oliveira
+V00349,13/07/2026,blindagem,Mão,90.00,C103,Amanda Lima
+V00784,28/08/2026,remoção fibra,Mão,45.00,C024,yasmin araújo
+V00785,ontem,banho de gel,Mão,110.00,C037,Tatiana Oliveira
+V00786,28.08.2026,manut. fibra,MÃO,"102,00",C105,Juliana
+V00787,2026-08-28,design sob.,,45.00,C061,Bruna Araújo
+V01760,03/12/26,manicure simpres,Mão,R$35,C113,Isabela Rodrigues
+V00789,semana passada,Blindagem de Unhas,MÃO,81.00,C077,Juliana
+V00790,28/08,Design de Sobrancelha,sobrancelha,"R$ 45,00",c118,Helena Freitas
+V00791,28/08/2026,Pedicure Simples,PÉ,pago,C088,Yasmin Nascimento
+V00792,29/08/2026,design com henna,Sobrancelha,?,44,Larissa Barros
+V00793,29/08/2026,pedicure podologia,Pe,R$140,C049,tatiana freitas
+V00794,29/08/2026,fibra d vidro,Mão,"160,00",C047,Gabriela Rodrigues
+V00795,29/08/2026,Alongamento em Gel,Mão,200.00,c071,NATÁLIA ALVES
+V00796,29/08/2026,Remoção de Gel/Fibra,Mao,?,C106,Vanessa Rocha
+V00797,29/08/2026,Fibra de Vidro,MÃO,136.00,C026,HELENA SOUZA
+V00798,29/08/2026,FIBRA DE VIDRO,mao,1600.00,C107,letícia oliveira
+V00799,29/08/2026,design de sombrancelha,Sob.,45 reais,C007,Amanda A.
+V00800,29/08/26,Esmaltação em Gel,Mão,R$70,C112,Patrícia Nascimento
+V00801,2026-08-29,REMOÇÃO,Mao,40.50,C118,Helena Freitas
+V00041,12/6/2026,banho de jel,,"R$ 99,00",C104,BEATRIZ MONTEIRO
+V00493,29/07/2026,pedicure,Pé,"R$ 45,00",C81,Isabela
+V00804,,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C016,Natália
+V00805,29/08/2026,Banho de Gel,Mão,"R$ 110,00",C112,Patrícia N.
+,,,,total dia: 780,,
+V00806,29/08/2026,Spa dos pés,Pé,R$95,C031,NATÁLIA SOUZA
+V00807,29/08/2026,Alongamento em Gel,Mãos,161.50,C104,Beatriz Monteiro
+V00808,29.08.2026,DESIGN DE SOBRANCELHA,Sobrancelha,45.00,c076,MARIANA ROCHA
+V00809,29/08/2026,pedi simples,Pé,45 reais,C027,Gabriela Fernandes
+V00810,29/08/2026,spa dos pes,,85.50,C114,Debora Alves
+V00811,29/08/2026,remocao de gel/fibra,mão,45.00,C094, Mariana Souza
+V00812,31/08/2026,manutencao de fibra,Mão,120.00 ,C65,Eduarda Rodrigues
+V00813,31/08,Blindagem de unhas,mao,90.00,C097,Gabriela
+V00814,31/08/2026,design c/ henna,Sobrancelha,"70,00",C104,Beatriz Monteiro
+V00815,01/09/2026,alongamento em gél,Mão,190.00,100,Raquel Araújo
+V00816,01-09-2026,Esmaltação em Gel,MÃO,"R$ 70,00",C008,juliana monteiro
+V00817,01/09/2026,Pedicure Simples,Pé,45.00 ,C049,Tatiana Freitas 
+V00818,01/09/2026,Spa dos Pés,,"R$ 95,00",C77,juliana moreira
+V00819,01/09/26,manut. fibra,Mao,120.00,C069,Carolina
+V00820,01/09/2026,Spa dos Pés,Pés,0,C007,Amanda Alves
+V00821,01/09/2026,Design de sobrancelha,Sobrancelha,"R$ 65,00",C091,Daniela Gomes
+V00405,18/07/2026,NailArt,,42.50,C007,Amanda Alvei
+V00823,2026-09-01,Design de Sobrancelha,SOBRANCELHA,R$45,c114,Débora Alves
+V00824,1 set 2026,DESIGN DE SOBRANCELHA,Sob.,45.00,C076,Mariana
+V00825,02/09/2026,Retoque micro,Sobrancelha,"R$ 250,00",C038,Maria Freitas
+V00826,02-09-2026,ESMALTAÇÃO EM GEL,Mao,70.00,C24, Yasmin Araújo
+V00827,02/09/2026,blindagem,Mão,"76,5",C077,juliana moreira
+V00828,02/09/2026,Manicure Simples,Mão,50.00,C062,Juliana
+V00829,02.09.2026,Pedicure Simples,Pé,,C-100,Raquel Araújo
+V00830,02/09/2026,Banho de Gel,mão,130.00,c101,Luana
+V00831,02/09/2026,banho de gel,Mãos,"R$ 130,00",C028,Raquel Nascimento
+V00832,02/09/2026,Esmaltação em Gel,Mão,70.00,C075,Helena Fernandes
+V00833,02/09/2026,henna,Sobrancelha,60.00,c089,yasmin barros
+V00783,28/8/2026,Manicure simples,Mão,35 reais,C116,Tatiano Rodrigues
+V00835,03/09/2026,Esmaltação em Gel,Mao,"R$ 70,00",C048,Sabrina Nascimento
+V00836,3/9/2026,Brow Lamination,sobrancelha,"110,5",C031,Natália Souza
+V00837,03/09/2026,manut. fibra,Mão,102.00,C103,Amanda L.
+V00838,03/09/2026,Pedicure simples,pé,R$45,C037,Tatiana Oliveira 
+V00839,03/09/2026,Manutenção de Fibra,Mão,"R$ 140,00",C104,Beatriz M.
+V00840,03-09-2026,Esmaltação em Gel,Mão,70.00,C070,Beatriz Teixeira
+V00841,03/09/2026,MICROPIGMENTAÇÃO,,585.00,C074,Amanda Monteiro
+V00842,03/09/26,Fibra vidro,Mão,160 reais,C85,carolina alves
+V00843,03/09/2026,design de sombrancelha,SOBRANCELHA,45.00,C027,Gabriela Fernandes
+V00844,03/09/2026,fibra de vidro pé,Pé,"R$ 160,00",C059,Yasmin Santos
+V00845,2026-09-03,Gel mão,,"R$ 80,00",C062,Juliana Rodrigues
+V00846,04/09/2026,esmalt. gel,Mão,"63,00",c032,Débora Carvalho
+V00847,04/09/2026,BROW LAMINATION,Sobrancelha,130.00,C055,Débora Barros
+V00848,4 set 2026,Banho de Gel,Mão,"R$ 99,00",C053,Vanessa Almeida
+V00849,04/09/2026,gel pé,Pé,80 reais,c083,Helena Mendes
+V00850,04/09/26,Spa dos Pés,Pé,95.00 ,9, Isabela Santos
+V00851,04/09/2026,,Sobrancelha,38.25,C039,Beatriz Moreira
+V00852,2026-09-04,Manutenção de Fibra,,108 reais,C106,Vanessa Rocha
+V00853,04/09/2026,,Pé,"R$ 45,00",0000,Yasmin Costa
+V00854,04/09/2026,pedicure,Pé,38.25,C118,Helena
+V00855,04/09/2026,Micropigmentação ,Sobrancelha,-650.00,C004,Beatriz Pereira
+V00856,2026-09-04,Manicure Simples,Mão,35.00,C079,Camila Barros
+V00857,05/09/26,fibra nos pes,Pés,140.00,C096,Aline Pereira
+V00858,05/09/2026,design c/ henna,Sobrancelha,60 reais,C21,Tatiana Gomes
+V00859,05/09/2026,fibra,Mãos,160.00,C019,Bruna Silva
+V00860,05-09-2026,Manicure Simples,Mão,"R$ 35,00",c097,Gabriela Moreira
+V00861,05/09/2026,esmaltação gel pé,Pé,"80,00",C009,Isabela Santos
+V00862,05/09/2026,Esmaltação em Gél,Mão,R$70,c080,Patrícia Freitas
+V00863,05/09/26,Esmaltacao em gel nos pes,Pé,90.00,C030,Vanessa Martins 
+V00864,05-09-2026,banho de gel,Mão,110.00,C061,Bruna Araújo
+V00865,05/09/2026,pedi simples,Pés,45.00,C078,Maria Souza
+V00866,05/09/26,Blindagem de Unhas,mão,90,C002,Ana Teixeira
+V00867,05/09/2026,Fibra de Vidro nos Pés,Pé,140.00,C059,Yasmin Santos
+V00868,05/09/2026,Pedicure com Podologia,Pés,120.00,C111,luana alves
+V00869,05/09/26,banho de jel,Mão,R$110,C076,Mariana Rocha
+V00870,05/09/2026,design de sombrancelha,Sobrancelha,"40,5",C110,Camila Freitas
+V00871,05/09/2026,Alongamento em Gel,Mão,R$171,C-112,Patrícia Nascimento
+V00872,5 set 2026,design c/ henna,Sobrancelha,-60.00,C109,yasmin pereira
+V00873,05/09/2026,pedicure,Pés,60.00,C100,Raquel Araújo
+V00874,05/09/2026,Pedicure Simples,Pé,45,120,Larissa  Souza
+V00875,05-09-2026,manut. fibra,Mão,120.00,C28,raquel nascimento
+V00876,7/9/2026,ALONGAMENTO EM GEL,Mão,"R$ 190,00",,Juliana Rodrigues
+V00877,07/09/2026,Remoção de gel,MÃO,45 reais,C089,Yasmin Barroo
+V01727,28/11/26,PEDICURE,Pé,0,C007,Amanda Alves
+V00879,08/09/2026,ESMALTAÇÃO GEL PÉS,,80.00,C118,Helena Freitas
+V00880,08/09/26,Manutenção de Fibra,Mao,"R$ 135,00",C027,Gabriela Fernandes
+V00881,8/9/2026,fibra,MÃO,160.00,C089,Yasmin Barros
+V00882,08/09/2026,MANUTENÇÃO DE FIBRA,Mãos,140,C114,Débora Alves
+V00883,2026-09-08,banho de gel,Mão,110,C094,mariana souza
+V00884,08/09/2026,Design de Sobrancelha,Sobrancelha,R$45,C035,Raquel Fernandes
+V00885,8/9/2026,ESMALTAÇÃO GEL PÉS,Pé,R$80,C049,Tatiana Freitas
+V00886,08/09,tirar gel,Mão,45.00,C051,Raquel  Barros
+V00887,08/09/2026,Manutenção fibra,Mão,"R$ 120,00",C111, Luana Alves
+V00888,hj,Pedicure  Simples,Pé,40.50,C068,Larissa Pereira
+V00889,08/09/2026,fibra,mão,160.00,C070, Beatriz Teixeira
+V00890,09/09/2026,Esmaltação em Gel,Mão,"70,00",c081,Isabela Mendes
+V00891,2026-09-09,BLINDAGEM DE UNHAS,,"76,50",C044,Larissa Barros
+V00892,09/09/26,Spa das Mãos,,"65,00",,Isabela Mendes
+V00893,09/09/2026,Fibra de Vidro,Mãos,160.00,C019,BRUNA SILVA
+V00894,09/09/2026,tirar gel,Mão,40.50,C112,Patrícia Nascimanto
+V00895,09/09/2026,ALONGAMENTO EM GEL,Mão,190.00,C026, Helena Souza
+V00896,,PEDICURE,PÉ,"45,00",C005,Vanessa Souza
+V00897,9/9/2026,Alongamento em Gel,Mão,R$190,C011,Aline Almeida
+V00898,09/09/2026,Design com Henna,Sobrancelha,60,C024,Yasmin Araújo
+V00899,09.09.2026,design de sombrancelha,Sombrancelha,45.00,C106,Vanessa
+V00900,09/09/2026,Alongamento em Gel,,R$190,C096,Aline Pereira
+V00901 ,09/09/26,Pedicure Simples,pé,"R$ 45,00",C029,Bruna Santos
+V00902,09/09/2026,Esmaltação em Gel,Mão,70,C111,Luana Alves
+V00903,09/09/2026,ESMALTAÇÃO EM GEL,Mão,70.00,C014,Aline Cardoso
+V00904,10/09/2026,Remoção de Gel/Fibra,mao,45.00,C019,Bruna Silva
+V00905,10/09/2026,pedicure,Pé,45.00,C107,LETÍCIA OLIVEIRA
+V01846,09/12/2026,Fibra de vidro nos pés,Pé,140.00,C097,GABRIELA MOREIRA
+V00907,10/09/26,blindagem,Mão,90,C117,Tatiana Lima
+V00908,10/09/2026,manut. fibra,mao,120.00,0000,Beatriz Monteiro
+V00909,10/09/2026,Pedicure Simples,Pe,"45,00",c059,Yasmin Santos
+V00910,10 set 2026,Brow Lamination,Sobrancelha,130.00,C010,Ana Oliveira
+V00911,10/09/2026,Fibra vidro,Mão,180,C002,ANA TEIXEIRA
+V00912,2026-09-10,Esmaltacao em gel,Mãos,"R$ 70,00",C003,Carolina Almeida
+V00913,10/09/2026,banho de jel,Mao,"110,00",C049,Tatiana Freitas
+V00914,10.09.2026,fibra d vidro,mão,160,C109,Yasmin Pereira
+V00915,10/09/2026,Alongamento em Gel,Mão,190.00,C91,daniela gomes
+V00916,10/09,Desing de Sobrancelha,sobrancelhas,45.00 ,C066, Renata Rocha
+V00917,10/9/2026,Fibra de Vidor,Mão,160 reais,C039, Beatriz Moreira
+V00918,2026-09-11,Fibra de Vidro nos Pés,Pé,"140,00",C109,Yasmin Pereira
+V00919,11.09.2026,Nail Art,Mão,50.00,C094,MARIANA SOUZA
+V00920,2026-09-11,Blindagem de Unhas,mão,90 reais,C046,Patrícia Fernandes
+--- semana 3 ---,,,,,,
+V00921,11/09/26,Spa dos Pés,Pés,1050.00,C024,YASMIN ARAÚJO
+V00922,,Design de Sobrancelha,Sobrancelha,?,C063,débora monteiro
+V00923,2026-09-11,Fibra de Vidro,Mão,"136,00",C009,Isabela Santos
+V00924,11/09/2026,Brow Lamination,Sobrancelha,130,C055,não anotou
+v00925,11/09/2026,Retoque micro,,"R$ 250,00",,Amanda Alves
+V00926,11/09/2026,Remoção de Gel/Fibra,MÃO,"R$ 45,00",C004,Beatriz Pereira
+V00927,11/09/2026,remoção fibra,Mão,"R$ 45,00",C026,Helena Souza
+V00928,11/09/2026,Spa dos Pés,Pés,?,0000,Juliana Carvalho
+V00929,11/9/2026,ESMALTAÇÃO GEL PÉS,Pé,68.00 ,C119,Renata Fernandes
+V00930,11/09/2026,design sob.,Sobrancelha,"R$ 45,00",C049,tatiana freitas
+V01824,07/12/2026,Fibra de Vidro,Mão,"160,00",C013,Ana A.
+V00932,11/09/2026,PEDICURE,Pé,"R$ 45,00",C096,ALINE PEREIRA
+V00933,12/09/2026,fibra,Mao,?,C118,Helena Freitas
+V00048,12/06/2026,Esmaltacao em gel nos pes,Pé,"R$ 80,00",C119,Renata Fernandes
+V00935,2026-09-12,REMOÇÃO,Mão,"38,25",c047,Gabriela Rodrigues
+V01569,14/11/2026,Spa dos Pés,Pé,95.00,C118,Helena F.
+V00937,12/09/2026,retoque micropigmentação,Sob.,250.00,C078,Maria Souza
+V00938,12/09/2026,RETOQUE MICRO,SOBRANCELHA,250 reais,,não anotou
+V00939,12/09/2026,Manicure Simples,mão,"R$31,50",C019,Bruna Silva
+V01332,22/10/2026,Manicure Simples,mão,"R$ 50,00",C052,Patrícia
+V01608,2026-11-19,blindagem,Mão,90.00,114,Débora  Alves
+V00942,12/09/2026,Manicure Simples,Mão,-45.00,C089,Yasmin Barros
+V00943,2026-09-12,spa das maos,,65.00,C049,Tatiana Freitas
+V00944,12/09/2026,Micropigmentação,Sobrancelha,"650,00",C091,Daniela Gomes
+V00945,12/09/2026,Esmaltação em Gel,Mão,fiado,C096,Aline Pereira
+V00946,12/09/2026,Esmaltação em Gel,MÃO,"70,00",C031,natália souza
+V00947,2026-09-12,Manicure simples,mao,35.00,C114,Débora Alves
+V00948,12/09/2026,pedi simples,Pé,60.00 ,C098,yasmin ribeiro
+V00949,14/09/26,Manutenção fibra,,120.00,C042,Priscila Souza
+V00950,14/09/2026,Pedicure Simples,Pés,"45,00",C-036,Paula R.
+V00951,14/09/26,remocao de gel/fibra,MÃO,45.00,54,?
+V00952,14/09/2026,pedi simples,Pé,60.00,C058,Eduarda ooreira
+V00953,14/09/26,blindagem de unha,Mão,R$90,C092,amanda teixeira
+V00954,2026-09-14,Spa dos pés,Pé,105.00,C62,juliana rodrigues
+V00955,14/09/2026,MANUTENÇÃO DE FIBRA,mão,"R$ 120,00",C015,Renata Cardoso
+V00956,14/09/2026,ESMALTAÇÃO EM GEL,Mão,70,C035,Raquel
+V00957,14/09/2026,banho de gel,Mao,110.00,0000,Helena Souza
+V00958,2026-09-15,blindagem de unha,Mão,"90,00",C061,Bruna Araújo
+V00959,15/09/2026,Spa dos pés,,"R$ 95,00",c104,Beatriz Monteiro
+V00960,2026-09-15,pedicure simpres,Pe,"45,00",C110,Camila Freitas 
+V00961,15/09/26,Fibra de Vidro nos Pés,PÉ,119 reais,C063,Débora Monteiro 
+V00962,15/09/2026,remoção fibra,Mao,45 reais,0000,Larissa Souza
+V00963,15/09/2026,Pedicure com Podologia,Pe,"120,00",C100,Raquel Araújo
+V00964,15/09/2026,Pedicure Simples,pe,"R$ 60,00",C54,Patrícia Martins
+V00906,10/09/2026,esmaltação gel pé,pe,100.00,71,Natália Alves
+V00966,15/09/2026,manut. fibra,mão,"120,00",C77,Juliana Moreira
+V00967,16/09/2026,Manicure Simples,Mão,35.00,C019,bruna silva
+V00968,16/09/2026,Esmaltação em Gel,Mão,"R$ 70,00",C079,CAMILA BARROS
+V00969,2026-09-16,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C049,Tatiana Freitas
+V00970,16/09/26,fibra nos pes,,140.00,C112,Patrícia Nascimento
+V00971,16/09/2026,gel pé,pe,80.00,C22,eduarda nascimento
+V00988,18/09/2026,Nail art,Mão,50.00,C049,Tatiana
+V00973,16/09/2026,MANICURE,MÃO,"R$ 35,00",C024,Yasmin Araújo
+V00974,16/09/26,ALONGAMENTO EM GEL,Mão,"R$ 190,00",C035,Raquel Fernandes
+V00975,17/09/2026,Manutenção de Fibra,Mão,1200.00,C080,Patrícia Freitas
+V00976,17/09/2026,Esmaltacao em gel,Mão,"70,00",c006,Sabrina Teixeira
+,,,,,,
+V00977,17/09/2026,Micropigmentação,Sobrancelha,585.00,C094,Mariana Souza
+V00781,28/08/26,Pedicure com Podologia,Pé,120 reais,c066,Renata Rocha
+V00979,17/09/26,Manicure Simples,Mão,35.00,c100,Raquel Araújo
+V00980,17/09/26,Manicure simples,,"R$ 29,75",C083,Helena Mendes
+V00588,08/08/2026,Esmaltação em Gel,Mão,"70,00",C100,raquel araújo
+V00982,18/09/2026,Esmaltação em Gel,Mão,"R$59,50",,YASMIN PEREIRA
+V00983,18/09/26,henna,Sobrancelha,60.00,C043,Helena Nascimento
+V00984,18/09/2026,pedicure simpres,Pés,45.00,C036,Paula Rodrigues
+V00985,2026-09-18,spa pés,PÉ,95.00,C025,Fernanda Oliveira
+V00986,18/09/2026,gel nos pés,Pe,80 reais,C078,Maria Souza
+V00987,18/09/2026,Banho de Gel,Mão,"R$ 110,00",C049,Tatiana Freitas
+V00972,16/09/2026,banho de jel,Mãos,110.00,C086,Priscila Silva
+V00989,18/09/2026,Manicure Simples,Mão,?,C104,Beatriz Monteiro
+V00990,18-09-2026,Spa das Mãos,Mão,65.00,C003,Carolina Almeida
+V00991,2026-09-18,Spa das Mãos,Mão,"R$ 65,00",C003,Carolina
+,,,,total dia: 780,,
+V00992,18/09/2026,Fibra de Vidro,Mão,160.00,C003,
+V00993,2026-09-18,pedi simples,Pés,45.00,C054,Patrícia
+V00994,18/09/2026,manutenção de fibra,mao,120.00,C051,RAQUEL BARROS
+V00995,18/09/2026,fibra,Mão,160.00,C098,Yasmin Ribeiro
+V00996,18/09/26,Spa dos Pés,pe,"95,00",C037,Tatiana Oliveira
+V00997,19/09/2026,Esmaltação em Gél,Mãos,70.00,C038,Maria Freitas
+V00998,19/09/2026,Alongamento em Gel,Mão,200,C084, Larissa Ribeiro
+V01658,24 nov 2026,Banho de Gel,Mãos,"93,5",C026,Helena Souza
+V01000,19/09/2026,esmalt. gel,Mão,63.00,59,Yasmin Santos
+V01001,19/09/2026,Esmaltação em Gel,Mao,"R$ 70,00",C068,Larissa
+V01002,19/09/2026,Design de Sobrancelha,SOBRANCELHA,"R$ 45,00",C120, Larissa Souza
+V01003,19/09/26,Banho de Gel,Mao,125.00,C109,Yasmin Pereira
+V01004,19/09/2026,Manicure Simples,mão,R$35,C062,Juliana Rodrigues
+V01005,19/09/2026,design de sombrancelha,sobrancelha,"40,5",C107,Letícia Oliveira 
+V01006,19/09/2026,manut. fibra,Mão,pago,c119,RENATA FERNANDES
+V01007,19/09/26,Gel mão,mao,63 reais,C096,Aline Pereira
+V01008,19/09/2026,spa das maos,Mão,"65,00",C091,Daniela Gomes
+V01009,19/09/2026,Esmaltação em Gel nos Pés,Pé,R$80,C007,amanda alves
+V01010,19/09/2026,Fibra vidro,,"R$ 160,00",C088,Yasmin Nascimento
+V01011,19/09/26,Design com Henna,Sobrancelha,"51,00",C027,Gabriela Fernandes
+V01012,21/09/2026,Banho de Gel,Mão,"R$ 110,00",C024,Yasmin Araújo
+V01013,21/09/2026,design de sombrancelha,Sobrancelha,38.25,C003,Carolina A.
+V01014,21/09/2026,Spa dos Pés,PÉ,95,C023,Camila Rodrigues
+V01015,2026-09-21,Remoção de Gel/Fibra,Mão,"R$ 45,00",C091,Daniela Gomes
+V01016,2026-09-21,design de sombrancelha,Sobrancelha,45,C008,Juliana Monteiro
+V01017,21/9/2026,Pedicure Simples,,"R$ 45,00",C017,Beatriz Martins
+V01018,21/09/2026,pedicure,Pé,45,C088,Yasmin Nascimento
+V01019,21/9/2026,podologia,Pé,120.00,6,Sabrina
+V01020,22/09/2026,Spa dos pés,Pé,"R$ 95,00",C077,Juliana Moreira
+V01021,22/09/2026,Pedicure Simples,,45,C075,HELENA FERNANDES
+V01022,22/09/2026,design c/ henna,SOBRANCELHA,60.00,C081,ISABELA MENDES
+V01023,22/09/2026,pedi simples,Pé,"R$ 45,00",C061,Bruna Araújo
+V01024,22.09.2026,NailArt,Mao,R$50,c100,raquel araújo
+V01025,22-09-2026,Design com Henna,Sobrancelha,"R$ 60,00",,Helena Mendes
+V01026,22/09/2026,Banho de Gel,Mão,"110,00",C009,Isabela S.
+V01027,22/09/2026,esmaltação gel,Mão,"R$ 70,00",C091, Daniela Gomes
+V01028,22/09/2026,Alongamento em Gel,MÃO,210.00,C56,Tatiana Alves
+V01029,23/09/2026,mani simples,Mao,"31,50",C108,Yasmin Alves
+V01030,23/09/2026,Esmaltação em Gel,Mão,59.50,c067,Helena B.
+V01031,23 set 2026,Esmaltação em Gel nos Pés,Pé,80.00,71,Natália Alves
+V01032,23/09/2026,MANUTENÇÃO DE FIBRA,MÃO,108.00,C081,Isabelo Mendes
+V01033,23/09/2026,gel pé,PÉ,80 reais,C116,Tatiana R.
+V01034,23/09/2026,gel pé,Pé,80.00,C049,tatiana freitas
+V01035,23/09/2026,DESIGN DE SOBRANCELHA,Sob.,38.25,C103,Amanda Lima
+V01036,23/09/2026,Pedicure Simples,PÉ,55.00 ,C096,Aline Pereira
+V01037,23/09/2026,Micropigmentação,Sobrancelha,650.00,C014,amiga da Bia
+V01038,23/09/2026,Esmaltação em Gel,Mão,"R$ 70,00",C072,?
+V01039,23/09/2026,Esmaltação em Gel,Mãos,70 reais,C097,gabriela moreira
+V01040,24/09/26,unha decorada,MÃO,50.00,C089,Yasmin Barros
+V01041,24/09/2026,Esmaltação em Gel,mao,"R$ 70,00",C055,Débora Barros
+V01042,24/09/2026,TINTURA DE SOBRANCELHA,Sobrancelha,40.00,C059,Yasmin Santos
+V01043,24/09/2026,Tintura de Sobrancelha,Sobrancelha,"R$ 40,00",C043,Helena Nascimento
+,,,,,,
+V01044,2026-09-24,NailArt,Mão,50.00,C096,Aline Pereira
+V01045,24/09/2026,fibra de vidro,,"160,00",C099,
+V01046,24/09/26,Retoque de Micropigmentação,,250.00 ,C060,Beatriz Santos
+V01047,24/09/2026,TINTURA DE SOBRANCELHA,,40.00,C081,Isabela
+V01048,24/09/26,Banho de Gel,Mão,"R$ 110,00",C039,beatriz moreira
+V01049,24/9/2026,mani simples,Mãos,35,C106,Vanessa R.
+V01050,25/09/2026,Pedicure Simples,pe,"R$ 45,00",C077,Juliana Moreira
+V01051,2026-09-25,Manicure Simples,Mão,"29,8",C049,Tatiana Freitas
+V01052,25/09/2026,Design com Henna,Sobrancelha,60,C031,Natália Souza
+V01053,25/09/2026,Pedicure  Simples,Pé,60.00,C078,MARIA SOUZA
+V01054,25/09/2026,design de sombrancelha,Sobrancelha,"R$ 45,00",C024,Yasmin Araújo
+V01055,25/09/2026,PEDICURE,Pé,45.00,C114,Débora
+V01056,25/09/2026,pedicure podologia,Pé,108.00,C079,camila barros
+V01057,25-09-2026,Brow Lamination,Sobrancelha,130,,Letícia Fernandes
+V01058,25-09-2026,brow lamination ,sobrancelhas,"R$ 130,00",C019,Bruna Silva
+V01059,semana passada,Design com Henna,SOBRANCELHA,60.00,C116,Tatiana Rodrigues
+V01060,25/09/2026,mani simples,Mão,"R$ 35,00",C071,Natália Alves
+V01061,25/09/2026,Banho de Gel,mao,110.00,C094,Mariana Souza
+V01062,25/09/26,Tintura de Sobrancelha,,40.00 ,C118,Helena Freitas
+V01063,26/09/2026,DESIGN DE SOBRANCELHA,Sombrancelha,"R$ 45,00",C022,Eduarda Nascimento
+OBS: conferir caixa,,,,,,
+V01064,26/09/2026,Fibra de Vidro nos Pés,Pé,140,,mariana rocha
+V01065,26/09/2026,unha decorada,MÃO,50,C094,Mariana Souza
+V01066,26/09/2026,esmaltação gel,Mão,"R$ 70,00",C054,Patrícia Martins
+V01067,26/09/26,tintura sob.,Sombrancelha,"R$ 40,00",C071,NATÁLIA ALVES
+V01068,2026-09-26,nail art,Mão,"R$ 50,00",C091,Daniela Gomes
+V01069,26/09/2026,blindagem,Mãos,90 reais,C049, Tatiana Freitas
+V01070,26/09/2026,Esmaltação em Gel nos Pés,Pé,80 reais,100,RAQUEL ARAÚJO
+V01071,26/09/2026,design sob.,Sobrancelha,45.00,C104,Beatriz Monteiro
+V01072,26/09/2026,brow lamination ,Sob.,"R$ 130,00",C-030, Vanessa Martins
+V01073,26/09/2026,Pedicure com Podologia,Pé,"R$ 120,00",C011,aline almeida
+V01074,26/09/2026,Esmaltação em Gel nos Pés,Pe,,C022,eduarda nascimento
+V01075,26/09/2026,banho de jel,Mão,110.00,C104,Beatriz Monteiro
+V01076,26/09/2026,Banho de Gel,Mão,"R$ 110,00",C096,Aline Pereira
+V01077,26 set 2026,design sob.,sobrancelha,"R$ 45,00",C076,Mariana Rocha
+V01078,26/09/2026,Spa dos Pés,,95.00,C089,yasmin barros
+V01079,26/09/2026,Pedicure Simples,Pé,40.50,c033,juliana alves
+V01080,26/09/2026,Design de Sobrancelha,Sobrancelha,"40,50",C083,helena mendes
+V01081,26/09/2026,Manicure Simples,Mão,35.00,,Yasmin Barros
+V01082,26 set 2026,Manutenção de Fibra,Mão,"R$ 120,00",C017,Beatriz Martins
+V01083,28/09/2026,Manutenção fibra,Mão,pago,C119,Renata
+V01084,28/09/2026,design com henna,sobrancelha,70.00,C067, Helena Barros
+V01085,28.09.2026,Remoção de Gel/Fibra,,55.00,C062,Juliana Rodrigues
+V01086,28/09/26,laminação de sobrancelha,Sobrancelha,"R$ 130,00",0000,Beatriz Moreira
+V01087,28/09/2026,manicure simpres,Mão,"35,00",C091,Daniela Gomes
+V01088,28/09/2026,Tintura de Sobrancelha,Mão,55.00,C119,Renata Fernandes
+V01089,28/09/2026,Design com Hena,Sobrancelha,80.00,C112,
+V01090,29/09/26,Banho de Gel,Mão,"R$ 93,50",C054,Patrícia Martins
+V01596,17/11/2026,Design de Sobrancelha,Sob.,"45,00",C077,Juliana Moreira
+V01092,2026-09-29,BLINDAGEM DE UNHAS,Mão,"90,00",C079,Camila Barros
+V01093,29/09/2026,Pedicure Simples,Pé,40.50,C061,Bruna Arasjo
+V01094,29/09/2026,Pedicure  Simples,Pé,R$45,C091,daniela gomes
+V01095,29/09/26,Spa dos pés,Pe,"R$ 95,00",C112,Patrícia Nascimento
+V01096,29/09/2026,Brow Lamination,Sobrancelha,"130,00",C100,Raquel Araújo
+V01097,29/09/2026,Esmaltação em Gel,Mão,R$70,C009,Isabela Santos
+V01098,29/09/2026,Esmaltação em Gel,Mão,R$63,C109,Yasmin Pereira
+V01099,29/09/2026,design sobrancelha,Sobrancelha,R$45,C112,Patrícia Nascimento
+V01100,30/09/2026,Nail Art,Mão,50.00 ,C116,Tatiana Rodrigues
+V01101,30/09/2026,Alongamento em Gel,mão,"R$ 171,00",C100,Raquel Araújo
+V01102,30/09/2026,manicure,Mão,35 reais,C119,Renata Fernandes
+V01103,30/09/2026,Pedicure Simples,Pé,55 reais,C081,Isabela Meedes
+V01104,30/09/2026,spa pés,Pé,95.00,C064,Amanda Cardoso
+V01105,30/09/2026,podologia,Pé,120.00,C050,renata oliveira
+V01106,30/09/2026,,Mão,"R$ 63,00",C026,Helena Souza
+V01107,30/09/2026,Brow Lamination,Sobrancelha,130.00,C117,Tatiana Lima
+V01108,30/09/2026,Esmaltação em Gel,Mão,"70,00",C27,Gabriela Fernandes
+V01109,30.09.2026,unha decorada,MÃO,50.00,,Juliana Carvalho
+V01110,01/10/26,Design de Sobrancelha,Sobrancelha,45.00,C082,Juliana Caevalho
+V01111,2026-10-01,Blindagem de Unhas,Mão,900.00,C117,Tatiana Lima
+V01112,01/10/2026,esmaltação gel pé,pé,72,C094,Mariana Souza
+V01113,1/10/2026,Nail Art,Mão,45,C107,Letícia Oliveira
+V01114,01/10/2026,Remoção de Gel/Fibra,Mão,"R$ 45,00",C054,Patrícia M.
+V01115,,Remoção de Gel/Fibra,,38.25,C085,Carolina A.
+V01116,01-10-2026,unha decorada,mão,R$50,C112,Patrícia Nascimento
+V01117,1 out 2026,esmaltação gel,Mão,70.00,c038,MARIA FREITAS
+V01118,1/10/2026,design com henna,SOBRANCELHA,R$80,C062,Juliana Rodrigues
+V01119,1/10/2026,ESMALTAÇÃO EM GEL,Mão,70.00,C100,Raquel Araújo
+V01120,2026-10-01,Esmaltação em Gel,Mão,70.00,C057,Beatriz Freitas
+V01121,01-10-2026,pedicure simpres,pe,"45,00",C095, Priscila Barros
+V01122,01/10/2026,Fibra de Vidro,MÃO,160 reais,C093,Carosina Ribeiro
+V01123,01/10/26,Pedicure c/ podologia,Pé,R$102,C019,Bruna
+V01124,02/10/2026,gel pé,Pé,R$80,11,?
+V01125,2 out 2026,Retoque de Micropigmentação,Sob.,R$250,C082,
+V01126,02/10/2026,Manicure simples,,"R$ 35,00",24,YASMIN ARAÚJO
+V00148,2026-06-22,Manicure simples,Mão,35 reais,C009,ISABELA SANTOS
+V01128,02/10/2026,blindagem de unha,Mão,90.00,C040,daniela oliveira
+V01129,02/10/2026,Esmaltação em Gel nos Pés,pe,72 reais,C019,Bruna Silva
+V01130,02/10/2026,Manicure  Simples,MÃO,29.75,C099,débora silva
+V01131,2026-10-02,design c/ henna,Sobrancelha,51.00,0000,Helena Fernandes
+V01132,02/10/2026,Fibra de Vidor,Mão,R$160,0000,Isabela Mendes
+V01133,02/10/2026,Manicure Simples,MÃO,35.00,C081,Isabela Mendes
+V01134,2/10/2026,Esmaltação em Gel nos Pés,Pés,90.00,C077,JULIANA MOREIRA
+V01135,02.10.2026,manicure simpres,Mão,31.50,C049,Tatiana Freitas
+v01136,02/10/2026,Esmaltação em Gel nos Pés,Pé,800.00,C109,Yasmin Pereira
+V01137,02/10/2026,Manicure  Simples,mão,"R$ 35,00",c058,eduarda moreira
+V01138,03.10.2026,pedi simples,Pé,"45,00",C100,Raquel Araújo
+V01139,03/10/2026,Pedicure Simples,pe,"R$ 38,25",C116,Tatiana R.
+V01140,03/10/2026,banho de jel,mão,110.00,C112, Patrícia Nascimento
+V01141,03/10/2026,Desing de Sobrancelha,sobrancelha,45.00,C009,Isabela
+V01142,03/10/2026,henna,,60.00,C044,LARISSA BARROS
+V01143,03/10/2026,Fibra vidro,Mão,160.00,C-007,amanda alves
+V01144,03/10/26,pedicure,Pé,45.00,C011,Aline Almeida
+V01145,03/10/2026,Desing de Sobrancelha,Sobrancelha,"R$ 45,00",C094,Mariana Souza
+V01146,03/10/2026,Alongamento em Gel,Mãos,190.00,0000,Camila Barros
+V01147,03/10/2026,Pedicure Simples,pé,R$45,C068,Larissa Pereira
+V01148,03/10/2026,Design de Sobrancelha,sobrancelhas,R$45,112,Patrícia Nascimento
+V01149,03/10/2026,esmaltação gel,Mãos,70.00,C019,Bruna Silva
+V01150,03.10.2026,FIBRA PÉ,Pé,140.00,C027,Gabriela Fernandes
+V01151,03/10/2026,Manicure Simples,Mão,"R$ 35,00",C049,Tatiana Freitas
+V01152,3/10/2026,ESMALTAÇÃO GEL PÉS,,95.00,C093,Carolina Ribeiro 
+V00392,18/07/2026,alongamento gel,Mão,190,C030,Vanessa Martins
+V01154,03/10/2026,BANHO DE GEL,Mão,120.00,C096,Aline Pereira
+V01155,05/10/2026,Esmaltação em Gel,mão,70.00,C108,Yasmin
+V01156,05/10/2026,Spa das Mãos,Mão,58.50,C006,Sabrina Teixeira
+V01157,05/10/2026,Esmaltacao em gel nos pes,Pé,80.00,C112,Patrícia Nascimento
+V01158,05/10/2026,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C057,Beatriz Freitas
+V01159,2026-10-05,,Mão,"110,00",C096,Aline Pereira
+V01160,06/10/2026,DESIGN DE SOBRANCELHA,Sobrancelha,45.00,C112,Patrícia Nascimento
+V00107,18/06/2026,Manicure Simples,Mão,0,C001,Renata Souza
+V01162,06/10/2026,Design de Sobrancelha,sobrancelhas,45.00,C078, Maria Souza
+V01163,06/10/26,Design + henna,Sobrancelha,60.00,C097,Gabriela Moreira
+V01164,06/10,Manicure Simples,mao,35.00,C057,Beatriz Freitas
+V01165,06/10/2026,NailArt,Mão,50,C117,Tatiana Lima
+V01166,06/10/2026,Esmaltação em Gel,Mãos,70,c100,Raquel Araújo
+V01167,,nail arte,Mão,50.00,C006,sabrina teixeira
+V01168,06/10/2026,esmaltação gel,Mão,70.00,C115,Yasmin
+V01169,06/10/2026,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C21,Tatiana Gomes
+V01170,,micro,Sombrancelha,585.00,C090,eduarda souza
+V01763,03/12/2026,Spa dos Pés,Pé,95,C031,natália souza
+V01172,07/10/26,Spa dos Pés,pé,80.75,0000,Isabela Mendes
+V01173,07/10/26,design c/ henna,Sobrancelha,60.00,C016, Natália Gomes
+V01174,07/10/26,Manicure Simples,MÃO,"35,00",C097,Gabriela Moreira
+V01175,7 out 2026,esmaltação gel,MÃO,"R$ 70,00",C037,Tatiana Oliveira
+V01176,07/10/2026,Esmaltação em Gel nos Pés,Pé,,C036,Paula Rodrigues
+V01177,07/10/2026,MICROPIGMENTAÇÃO,sobrancelhas,552.50,C077,Juliana Moreira
+V01178,7/10/2026,Pedicure Simples,pé,45.00,C035,Raquel Fernandes
+V01179,07/10/2026,Pedicure Simples,Pé,45.00,c024,Yasmin Araújo
+V01180,07/10/2026,pedi simples,pe,40.50,C007,Amanda Alves
+V01181,07/10/2026,manicure simpres,Mão,-35.00,C007,AMANDA ALVES
+V01182,07/10/2026,Pedicure simples,Pé,"45,00",C081,Isabela Mendes
+V01183,,pedi simples,Pé,45.00,C041,Priscila Almeida
+V01184,7/10/2026,Esmaltação em Gel nos Pés,Pe,800.00,74,Amanda Monteiro
+V01185,08/10/2026,DESIGN DE SOBRANCELHA,Sombrancelha,45.00,C114,Débora Alves
+,08/10/2026,SPA DOS PÉS,Pé,95.00,C094,Mariana Souza
+V01187,sab,fibra de vidro,Mão,160.00,C111,Luana Alves
+V01188,08/10/2026,blindagem,Mao,pago,C094,Mariana Souza
+V01189,08/10/2026,Design com Henna,,"R$ 51,00",C062,Juliana Rodrigues
+V01190,08/10/2026,Esmaltação em Gel,Mão,"70,00",C065,Eduarda Rodrigues
+V01191,08/10/2026,MANUTENÇÃO DE FIBRA,Mãos,120.00,c079,Camila
+V01192,08/10/2026,Pedicure c/ podologia,Pé,135.00,C017,Beaoriz Martins
+V01193,08/10/2026,Pedicure Simples,pé,45.00,c055,DÉBORA BARROS
+V01194,08/10/2026,Pedicure Simples,pé,"45,00",C-119,Renata
+V01195,08/10/2026,Design de Sobrancelha,Sobrancelha,45 reais,C81,Isabela Mendes
+V01196,09.10.2026,Desing de Sobrancelha,Sobrancelha,45,0000,Helena Fernandes
+V01197,09/10/2026,Manicure simples,Mão,35 reais,C116,Tatiana Rodrigues
+V01198,09/10/2026,pedicure simpres,PÉ,45.00,C062,JULIANA RODRIGUES
+V01199,09/10/2026,ESMALTAÇÃO EM GEL,Mão,63.00,C118,Helena Freitas
+V01200,09/10/2026,Spa dos Pés,Pé,95.00,C-081,Isabela Mendes
+V01201,09-10-2026,Esmaltação em Gel nos Pés,Pé,"80,00",C008,Juliana
+V01202,09/10/2026,Pedicure simples,PÉ,"45,00",C097,Gabriela Moreira
+V01203,09/10/2026,,pe,R$80,C062,Juliana Rodrigues
+V01204,09/10/2026,Nail Art,Mão,"R$ 50,00",C027,Gabriela Fernandes
+V01205,09/10/2026,Design de sobrancelha,,45.00,C090,eduarda souza
+V01206,09/10/2026,Pedicure com Podologia,Pé,120.00,C114,Débora Alves
+V01207,09/10/2026,Pedicure Simples,Pé,45.00,69,Carolina Pereira
+V01208,09/10/2026,Manicure simples,Mao,"R$ 55,00",C113,isabela rodrigues
+V01209,09/10/2026,Design de Sobrancelha,Sobrancelha,45.00 ,C049,Tatiana Freitas
+V01210,09/10/2026,FIBRA DE VIDRO,MÃO,"160,00",C094,mariana souza
+V01211 ,09/10/2026,Manutenção fibra,MÃO,"R$ 120,00",c052,Patrícia Alves
+V01212,10 out 2026,manutenção de fibra,MÃO,120.00,C115,Yasmin Teixeira
+V01213,10-10-2026,Tintura de Sobrancelha,Sobrancelha,"36,00",C089,Yasmin  Barros
+V01214,10/10/2026,esmaltação gel pé,pé,80.00,C022,Eduarda Nascimento
+V01215,10/10/2026,RETOQUE MICRO,SOBRANCELHA,212.50,C020,Yasmin Costa
+V01216,10/10/2026,Design com Henna,Sobrancelha,"R$ 60,00",C112,Patrícia N.
+V01217,10/10/2026,Esmaltação em Gel nos Pés,pe,-80.00,C062,Juliana Rodrigues
+V01218,10/10/2026,Manutenção de Fibra,Mão,135,C028,Raquel Nascimento
+V01219,,Design com Henna,Sob.,"R$ 60,00",C030, Vanessa Martins
+V01220,10/10/2026,pedi simples,,45.00,C050,Renata Oliveira 
+V01221,10/10/2026,Spa dos pés,pé,"R$ 95,00",C018,Paula Nascimento
+V01222,10/10/2026,Esmaltação em Gél,Mão,,C096,Aline Poreira
+V01223,10/10/2026,Design de sobrancelha,,40.50,C62,Juliana Rodrigues
+V01224,10/10/2026,Fibra de Vidro,,"R$ 160,00",C085,Carolina Alves
+V01225,10/10/2026,Spa dos pés,Pe,"95,00",C074,AMANDA MONTEIRO
+V01334,22/10/2026,Esmaltação em Gel,Mão,?,C045,Letícia Fernandes
+V01227,10/10/2026,remoção fibra,mao,"45,00",C062,JULIANA RODRIGUES
+V01228,10/10/2026,micro,Sob.,"R$ 670,00",C104,Beatriz Monteiro
+V01229,2026-10-10,Fibra de Vidro nos Pés,Pé,"R$ 155,00",C096,Aline Pereira
+V00582,07/08/2026,esmaltação gel,Mão,R$70,C043,Helena Nascimento
+V01231,12/10/2026,Fibra de Vidro nos Pés,Pé,140.00,C006,Sabrina Teixeira
+V01232,12/10/2026,Manicure  Simples,mao,R$35,C100,RAQUEL ARAÚJO
+V00444,24/07/2026,Banho de Gel,Mãos,"110,00",C052,patrícia alves
+V01234,13/10/2026,Esmaltacao em gel nos pes,Pe,80.00,C050,Renata Oliveira
+V01235,13/10/2026,Fibra de Vidro,Mão,170,C026,Helena Souza
+V01640,21/11/2026,BLINDAGEM DE UNHAS,,100,C019,Bruna S.
+V01237,13/10/2026,Desing de Sobrancelha,Sobrancelha,"45,00",C057,Beatriz Fseitas
+V01238,13/10/2026,Pedicure c/ podologia,Pé,"120,00",C024,YASMIN ARAÚJO
+V01239,2026-10-13,Manicure Simples,Mãos,50.00,C035,Raquel Fernandes
+V01240,13-10-2026,Blindagem de Unhas,Mão,90.00 ,C039,Beatriz Moreira
+V1241,13/10/2026,pedicure simpres,Pé,45,C052,Patricia Alves
+V01242,13/10/26,Esmaltação em Gél,Mão,,C111,Luana Alves
+V01243,13/10/2026,Manutenção de Fibra,Mão,120,C042,Priscila Souza
+V01244,13/10/2026,Manicure Simples,,fiado,C073,Paula Gomes
+V01245,13/10/2026,Pedicure  Simples,Pé,R$45,C088,Yasmin Nascimento
+V01246,14/10/2026,Design de Sobrancelha,SOBRANCELHA,"R$ 45,00",C033,cliente nova
+V01247,14/10/26,Spa dos Pés,pé,95.00,C030,Vanessa Martins
+V01248,14/10/2026,Remoção de Gel/Fibra,Mão,45.00,C090,Eduarda Souza
+V01249,14/10/2026,Manicure  Simples,mao,29.75,C003,Carolina
+V01250,14/10/2026,Manicure Simples,Mao,35.00,C016,Natália  Gomes
+V01251,14/10/2026,Alongamento em Gel,Mão,171 reais,C026,HELENA SOUZA
+V01252,14-10-2026,Manicure Simples,Mão,35.00,81,Isabela Mendes
+V01253,14/10/2026,pedi simples,pe,"R$ 65,00",C019,Bruna Silva
+V01254,15/10/2026,Design com Hena,Sobrancelha,60.00,C78,Maria Souza
+V01255,15/10/2026,Spa dos Pés,Pé,"95,00",C032,Débora Carvalho
+V01256,15/10/2026,Esmaltação em Gel nos Pés,Pé,80.00,C115,yasmin teixeira
+V01257,15/10/2026,design com henna,Sobrancelha,60,C100,Raquel Araújo
+V01258,15/10/26,Manicure Simples,mão,35.00,C100,Raquel Araújo
+V01259,15/10/2026,Manicure simples,mão,35.00,C118,Helena Freitas
+V01260,15/10/2026,Spa das Mãos,mão,"65,00",C116,Tatiana Rodrigues
+V01261,15.10.2026,spa mãos,,65.00,C022,Eduarda Nascimento
+V01262,15/10/2026,gel pé,Pé,80.00,C114,débora alves
+V01263,hj,Manicure simples,Mão,35,C078,Maria Souza
+V01264,15/10/2026,Design com Henna,sobrancelhas,60.00,C022,eduarda nascimento
+V01265,15/10/2026,esmaltação gel pé,Pé,80.00,C035,raquel fernandes
+V01266,15.10.2026,Pedicure  Simples,Pé,R$45,C070,Beatriz Teixeira
+V01267,2026-10-16,nail art,mao,"R$ 50,00",C109,Yasmin Pereira
+V01268,16/10/26,pedicure,Pé,45.00,C002,Ana Teixeira
+V01269,16.10.2026,Spa das Mãos,mão,65.00,C078,Maria Souza
+V00763,26/08/2026,Desing de Sobrancelha,sobrancelhas,40.50,C089,Yasmin B.
+V01271,16/10/26,Manicure Simples,Mão,50.00,74,Amanda Monteiro
+V01272,16/10/26,design sobrancelha,Sobrancelha,R$45,C038,maria freitas
+V01273,16/10/2026,retoque micropigmentação,,250.00,c089,Yasmin Barros
+V01274,16/10/2026,Manicure simples,Mão,fiado,C092,Amanda Teixeira
+V01275,2026-10-16,nail art,Mao,45.00,C026,Helena Souza
+V01276,,Pedicure c/ podologia,Pe,"R$ 140,00",C081,Isabela Mendes
+V01277,2026-10-16,Esmaltação em Gel nos Pés,Pé,R$80,C068,LARISSA PEREIRA
+V01278,16/10/2026,Retoque micro,Sobrancelha,,5,Vanessa Souza
+v01279,16.10.2026,,pé,120.00 ,C055,DÉBORA BARROS
+V01280,16/10/2026,REMOÇÃO,Mão,45.00,C117,Tatiana Lima
+V01281,16/10,Fibra de Vidro nos Pés,PÉ,R$126,C030,Vanessa Martins
+V01645,21 nov 2026,Blindagem de Unhas,Mão,"90,00",c079,cliente nova
+V01283,17/10/2026,Manicure Simples,Mao,35.00,C086,Priscila Silva
+V01284,17/10/2026,Manicure Simples,Mão,"45,00",C082,Juliana Carvalho
+V01285,17-10-2026,esmaltação gel,Mão,"R$ 80,00",C81,Isabela Mendes
+V01286,17/10,Blindagem de Unhas,Mao,90.00,C104,Beatriz Monteiro
+V01287,17/10/26,banho de jel,Mão,110 reais,C119,Renata Fernandes
+V01288,17/10/26,Design de sobrancelha,Sombrancelha,"R$ 45,00",C102,Fernanda Fernandes
+V01289,2026-10-17,Banho de Gel,Mão,fiado,c019,Bruna Silva
+,2026-08-20,PEDICURE,Pé,?,C078,Maria
+V01291,17/10/2026,pedicure simpres,Sobrancelha,45.00 ,C019,Bruna Silva
+V01292,17/10/26,Manutenção de Fibra,Mão,"R$ 130,00",C024,Yasmin Araújo
+V01293,17/10,Esmaltação em Gel,Mão,70.00,C012,Mariana Mendes
+V01294,17/10/26,Blindagem de unhas,Mão,90.00,C104,Beatriz
+V01295,17/10/2026,Fibra de Vidro,Mão,160.00 ,C088,Yasmin Nascimento
+V00004,09/06/2026,Remoção de Gel/Fibra,MÃO,R$55,C019,Bruna Silva
+V01297,17/10/2026,Pedicure com Podologia,Pés,102.00,C082,Juliana Carvalho
+V01298,2026-10-17,MANUTENÇÃO DE FIBRA,Mao,120,C002,ana teixeira
+V01299,17/10/2026,PEDICURE,Pé,R$45,C014,Aline Cardoso
+V01300,17/10/2026,pedicure simpres,Pe,?,C028, Raquel Nascimento
+V01301,19/10/2026,alongamento em gél,Mão,R$190,C26,Helena Souza
+V01302,19/10/2026,Retoque micro,,250.00,C064,Amanda Cardoso
+V01303,2026-10-19,Manicure Simples,Mão,35.00,88,YASMIN NASCIMENTO
+V01304,19/10/2026,Banho gel,Mão,130,C104,Beatriz Monteiro
+V01305,19/10/2026,,mao,55.00,C074,cliente nova
+V01306,19/10/2026,Esmaltação em Gél,Mão,70.00,,Patrícia Nascimento 
+V01307,19/10/26,Banho de Gel,Mão,110.00,C026,Helena Souza
+V01308,19/10/2026,Design de Sobrancelha,sobrancelhas,"38,25",C043,Helena Nascimento
+V01309,19/10/2026,Design com Henna,Sobrancelha,60.00,C050,Renata Oliveira 
+V01310,20.10.2026,Esmaltação em Gél,Mão,"70,00",C116,
+V01311,20/10/26,Esmaltação em Gel,,"R$ 70,00",C95,PRISCILA BARROS
+V01312,20/10/26,Esmaltacao em gel,Mão,80.00,c019,bruna silva
+V01313,2026-10-20,Esmaltação em Gél,MÃO,70.00,C062,Juliana R.
+V01314,20/10/26,fibra,mao,"R$ 160,00",C038,Maria Freitas
+V01315,,Micropigmentação,sobrancelha,650.00,C114,Débora Alves
+V01316,21/10/2026,Fibra de Vidor,Mão,160.00,C056,Tatiana A.
+V01317,21/10/2026,Fibra de Vidro,Mãos,"R$ 175,00",C063,Débora Monteiro
+V01318,21/10/2026,Fibra de Vidro nos Pés,pé,140.00,C031,Natália Souza
+V01319,21/10/2026,Design com Henna,Sobrancelha,54.00,C081,ISABELA MENDES
+V01320,21/10/2026,Blindagem de Unhas,Mãos,90 reais,C007,Amanda Alves
+V01321,21/10/2026,REMOÇÃO,Mão,45,,Yasmin Santos
+V01322,2026-10-21,spa pés,Pe,"R$ 105,00",C014,ALINE CARDOSO
+V01323,21/10/2026,spa pés,Pé,95.00,C055,débora barros
+V01324,2026-10-21,FIBRA DE VIDRO,Mão,pago,C120,larissa souza
+V01325,22-10-2026,Pedicure  Simples,Pé,45 reais,C080,PATRÍCIA FREITAS
+V01326,22 out 2026,Esmaltação em Gel,Mão,pago,C094,Mariana Souza
+V01327,22/10/2026,Esmaltação em Gel nos Pés,Pé,72.00,c094,mariana souza
+V01328,22/10/2026,MANUTENÇÃO DE FIBRA,Mão,120 reais,C93,Carolina Ribeiro
+V01329,22/10/26,Desing de Sobrancelha,Sobrancelha,45,C094,Mariana Souza
+V00074,15/06/2026,Brow Lamination,Sobrancelha,130.00,C050,Renata Oliveira
+V01331,22/10/2026,Brow Laminação,sobrancelhas,"R$ 130,00",C070,Beatriz Teixeira
+V00940,12/09/2026,Spa dos pés,Pé,"R$ 95,00",c029,Bruna Santos
+V01333,2026-10-22,Esmaltação em Gel,Mão,63.00,C077,Juliana Moreira
+V01226,10/10/2026,Design com Henna,Sombrancelha,51.00,C074,amanda monteiro
+V01335,22/10/2026,Fibra de Vidro nos Pés,Pé,140.00,C097,Gabriela Moreira
+V01336,22/10/2026,Design de sobrancelha,Sobrancelha,pago,C097,Gabriela Moreira
+V00747,24/08/26,banho de jel,Mão,110,C038,Maria F.
+V01338,23/10/2026,Manutenção de Fibra,Mão,120.00,C067,Helena Barros
+V01339,23/10/2026,Spa dos Pés,pe,"95,00",C090,Eduarda
+V01340,2026-10-23,ESMALTAÇÃO GEL PÉS,Pé,80.00,C104,Beatriz Monteiro
+V01341,23/10/2026,Micro pigmentação,Sobrancelha,pago,C009,Isabela Santos
+V01342,23/10/2026,Manicure simples,Mão,35.00,C112,patrícia nascimento
+V01343,23/10/2026,Manicure Simples,Mão,pago,C036,Paula Rodrigues
+V01344,23/10/2026,Design com Henna,Sobrancelha,60.00,,natália alves
+V01345,23/10/26,RETOQUE MICRO,sobrancelhas,"212,5",C074,AMANDA MONTEIRO
+V01346,23/10/2026,Blindagem de Unhas,Mão,"R$ 81,00",C096,aline pereira
+V01347,23/10,Manicure Simples,Mão,"R$ 35,00",C111, Luana Alves
+V01348,23/10/2026,Esmaltação em Gel nos Pés,Pés,80.00,C056,Tatiana Alves
+V01349,23/10/2026,banho de gel,Mão,110.00,c081,isabela mendes
+V01350,23/10/2026,Nail Art,Mão,42.50,C039,beatriz moreira
+V01351,23/10/26,ESMALTAÇÃO EM GEL,MÃO,70.00,C34,Daniela Barros
+V01352,23/10/26,design de sombrancelha,SOBRANCELHA,45.00,C007,Amanda  Alves
+V01353,24/10/2026,Pedicure com Podologia,Pé,R$120,C037,tatiana oliveira
+V01354,24/10/2026,Spa dos Pés,Pé,95.00,C089,Yasmin Barros
+V01355,24/10/2026,Manicure simples,Mão,"R$29,75",C042,Priscila Souza
+V01356,24/10/2026,MANUTENÇÃO DE FIBRA,Mãos,120,C027,Gabriela
+V01357,24/10/2026,TINTURA DE SOBRANCELHA,Sobrancelha,"R$ 40,00",C-022,Eduarda Nascimento
+V01358,24/10/2026,Pedicure Simples,,38.25,C019,Bruna Silva
+V01359,,,Sob.,?,0000,Tatiana Lima
+V01360,24/10/26,Retoque de Micropigmentação,Sobrancelha,250.00,C076,Mariana Rocha
+V01361,24/10/2026,Alongamento em Gel,Mão,190.00,C112,Patrícia Nascimento
+V01362,24/10/2026,tintura sobrancelha,Sob.,"40,00",C089,Yasmin
+V01363,24-10-2026,Brow Laminação,sobrancelha,"110,5",C046,PATRÍCIA FERNANDES
+V01364,24/10/2026,Design com Henna,Sob.,60,C021,Tatiana Gomes
+V01365,24/10/26,blindagem,Mão,100.00,C109,Yasmin Pereira
+V01366,24/10/2026,Pedicure simples,Pé,45.00,C026,Helena Souza
+V01367,24/10/2026,design de sombrancelha,Sobrancelha,"R$38,25",c026,Helena Souza
+V00387,17/7/2026,alongamento gel,Mao,"190,00",C104,Beatriz Monteiro
+V01369,24/10/2026,Spa das Mãos,Mão,85 reais,c081,isabela mendes
+V01370,24/10/2026,Manutenção de Fibra,Pé,?,c022,Eduarda Nascimento
+V01371,24/10/2026,Manutenção de Fibra,Mão,120 reais,C037,Tatiana Oliveira
+V01372,24-10-2026,design c/ henna,Sobrancelha,R$60,C011,Aline
+V01373,26/10,Tintura de Sobrancelha,Sobrancelha,40.00,C104,Beatriz Monteiro
+V00064,13/06/2026,Esmaltação em Gel,Mão,-59.50,C062,Juliana Rodrigues
+V01375,26.10.2026,Pedicure Simples,Pé,45.00,C011,Aline Almeida
+V01376,2026-10-26,Design + henna,SOBRANCELHA,R$51,0000,Renata Fernandes
+V01377,26/10/2026,MANICURE,Mão,35.00,C056,Tatiana
+V01378,26/10/26,Pedicure Simples,Pé,"R$ 45,00",c094,MARIANA SOUZA
+V01379,26/10/2026,Esmaltação em Gel,Mão,85.00,C052,Patrícia
+V01380,26/10/2026,Design de sobrancelha,Sobrancelha,45.00,C039,Beatriz Moreira
+V01381,26/10/2026,Manicure Simples,mão,35.00,C001,Renata  Souza
+V01382,26/10/2026,Design de sobrancelha,Sombrancelha,45.00,C063,Débora Monteiro
+V01383,2026-10-27,Spa dos pés,Pé,80.75,C031,Natália Souza
+V01384,27/10/2026,REMOÇÃO,Mão,R$45,C118, Helena Freitas
+V01385,27/10/2026,Spa das Mãos,MÃO,"65,00",C059,Yasmin Santos
+V01386,27/10/2026,Retoque de Micropigmentação,Sobrancelha,250.00,C105,juliana oliveira
+V01387,27/10/2026,MANICURE,Mãos,R$35,C34,Daniela Barros
+V01388,27/10/2026,Nail Art,Mão,65 reais,C094,Mariana Souza
+V01399,28.10.2026,Brow Lamination,Sobrancelha,117.00,C019,Bruna Silva
+V01390,28/10/2026,Pedicure Simples,Pés,45.00,C117,Tatiana Lima
+V01391,28/10,Esmaltação em Gel,Mão,70.00,C013,Ana Alves
+V01392,28/10/2026,,Sobrancelha,"R$ 60,00",C107,Letícia Oliveira
+V01393,28/10/2026,Spa dos Pés,Pé,,C092,Amanda Teixeira
+V01394,28/10/2026,Design de Sobrancelha,Sobrancelha,-45.00,C004,Beatriz Pereira
+V01395,28.10.2026,spa mãos,Mão,65 reais,C047,Gabriela Rodrigues
+V01396,28/10/2026,Esmaltacao em gel,Mão,70.00,C028,Raquel Nascimento
+V01397,28/10/2026,Pedicure simples,Pé,"45,00",C107,Letícia Oliveira
+V01398,2026-10-28,Pedicure Simples,Pé,"R$ 38,25",C097,Gabriela Moreira
+V01389,27/10/2026,Blindagem de Unhas,Mão,90.00,C114,Débora Alves
+V01400,28/10/2026,SPA DAS MÃOS,Mão,65 reais,C041,Priscila Almeida
+V01401,29/10/2026,Desing de Sobrancelha,Sob.,"R$ 55,00",C-047,Gabriela R.
+V01402,29/10/2026,fibra,Mão,"R$ 144,00",C110,Camila Freitas
+V01403,29/10/2026,Banho de Gel,Mão,110.00,c027,Gabriela Fernandes
+V01404,29/10/2026,Desing de Sobrancelha,Sobrancelha,"38,25",C018,Paula Nascimento
+v01405,29/10/2026,Design de Sobrancelha,Sobrancelha,"40,5",C007,Amanda Alves
+V01406,29/10/2026,Spa das Mãos,Mão,"R$55,25",c114,Débora Alves
+,29/10/2026,Esmaltação em Gel nos Pés,Pé,R$80,C097,Gabriela Moreira 
+V01408,29/10/2026,fibra de vidro,Mão,160,C113,Isabela  Rodrigues
+V01409,29/10/2026,MANICURE,Mão,R$35,C109,Yasmin Pereira
+V01410,29/10/2026,Manutenção de Fibra,Mão,120.00,C024,Yasmin Araújo
+V01411,29/10/2026,Fibra de Vidro,Mão,"144,00",C078,Maria
+V01412,29/10/2026,PEDICURE,Pé,,C095,Priscila Barros
+V01413,29-10-2026,Design de sobrancelha,Sob.,0,C002,Ana Teixeira
+V01414,2026-10-30,Brow Lamination,Sobrancelha,"130,00",C109,Yasmin Pereira
+V01415,2026-10-30,Esmaltação em Gél,,595.00,C089,Yasmin Barros
+V01416,30/10/2026,Tintura de Sobrancelha,Sobrancelha,"R$ 40,00",C58,Eduarda Moreira
+V01417,30/10/2026,DESIGN DE SOBRANCELHA,sobrancelhas,"R$ 45,00",C042,Priscila  Souza
+V01418,30/10/2026,remocao de gel/fibra,Mão,45.00,C049,tatiana freitas
+V01419,30/10/2026,manicure simpres,Mão,"R$ 35,00",C068,Larissa Pereira
+V01420,2026-10-30,Fibra de vidro nos pés,Pé,"R$ 140,00",C092,Amanda
+V01421,30/10/26,blindagem,Mao,90.00,C119,Renata Fernandes
+V01422,30/10/2026,design com henna,Sombrancelha,60.00,C104,Beatriz Monteiro
+V01423,30/10/2026,Manicure simples,Mão,"35,00",C089,Yasmin Barros
+V01424,30/10/2026,Remoção de Gel/Fibra,Mao,38.25,C090,Eduarda Souza
+V01425,30/10/2026,Blindagem de Unhas,Mão,"R$ 81,00",C081,Isabela Mendes
+V01426,31/10/2026,banho de gel,mão,"R$ 110,00",C081,Isabela Mendes
+V01427 ,31/10/26,Design de Sobrancelha,Sobrancelha,45.00,c096,Aline Pereira
+V01428,31/10/2026,Pedicure Simples,PÉ,-45.00,c036,Paula R.
+V01429,31/10/2026,BLINDAGEM DE UNHAS,Mão,90.00,C064,amiga da Bia
+V01430,31/10/2026,Spa das Mãos,mao,65,C37,Tatiana Oliveira
+V01431,31/10/2026,fibra de vidro,Mão,R$160,C068,Larissa Pereira
+V01432,31/10/2026,Manicure  Simples,Mão,31.50,C007,Amanda Alves
+V01433,31/10/2026,Retoque de Micropigmentação,sobrancelha,250.00,C052,patrícia alves
+V01434,sab,Esmaltação em Gel nos Pés,Pé,68.00,C014,Aline Cardoso
+V01435,31/10/2026,Design de Sobrancelha,Sobrancelha,0,C027,não anotou
+V01436,31/10/2026,Alongamento em Gel,Mão,R$190,C048,Sabrina Nascimento
+V01437,31.10.2026,Micropigmentação,Sobrancelha,R$650,C006,Sabrina Teixeira
+V01438,31/10/2026,manutenção de fibra,Mão,120.00,C042,priscila souza
+V01439,31/10/2026,Manicure Simples,Mão,35.00,C077,Juliana Moreira
+V01440,31/10/2026,Spa dos Pés,PÉ,-80.75,C067,Helena Barros 
+V01441,31/10/2026,spa mãos,Mão,65.00,c017,Beatriz Martins
+V01442,31 out 2026,Spa dos Pés,Pé,95.00,C079,Camila Barros
+V01443,2026-10-31,REMOÇÃO,Mão,45,C053,Vanessa Almeida
+V01621,20/11/2026,pedi simples,,"45,00",,Gabriela Fernandes
+V01445,31/10/2026,MANICURE,,R$35,C007,Amanda Alves
+V01446,31/10/2026,fibra nos pes,Pés,140.00,C006,Sabrina Teixeira
+V01447,31/10/2026,Manicure simples,Mão,"35,00",C048,Sabrina Nascimento
+V01448,31/10/2026,Esmaltação em Gel nos Pés,Pé,80.00,C031,Natália Souza
+V01449,2026-11-02,Brow Lamination,Sob.,130.00,C9,Isabela Santos
+V01450,02/11/2026,manicure simpres,Mãos,35.00,C043,Helena N.
+V01451,02/11/2026,pedicure,Pé,45.00,C113,Isabela Rodrigues
+V01452,2026-11-02,Pedicure Simples,PÉ,"45,00",C119,renata fernandes
+V01453,02/11/2026,Pedicure simples,pe,40.50,C104,Beatriz M.
+V01454,03/11/2026,Design de Sobrancelha,Sombrancelha,45.00,C046,Patrícia Fernandes
+V01455,03/11/2026,Nail Art,Mão,50.00,C068,larissa pereira
+V01456,03/11/2026,design sob.,Sobrancelha,"R$ 65,00",C074,Amanda Monteiro
+V01457,03/11/2026,BLINDAGEM DE UNHAS,Mão,0,C028,Raquel  Nascimento
+V01458,03/11/26,Manicure Simples,Mãos,29.75,C046,Patrícia Fernandes
+V01459,3/11/2026,blindagem,Mao,76.50,C049,tatiana freitas
+V01460,03/11/2026,Remoção de Gel/Fibra,mao,45.00,C039,Beatriz Moreira
+V01461,2026-11-03,blindagem de unha,Mao,90.00,C31, Natália Souza
+V01462,04/11/2026,Pedicure simples,Pé,45.00,C112,patrícia nascimento
+V01463,04/11/26,esmalt. gel,Mão,70.00,C068,larissa pereira
+V01464,2026-11-04,Micropigmentação,Sobrancelha,R$650,C035,Raquel Fernandes
+V01465,04/11/2026,Design com Hena,Sombrancelha,"60,00",C114,Débora Alves
+V01466,04/11/2026,Manicure  Simples,Mão,35.00,C027,Gobriela Fernandes
+V01467,04-11-2026,fibra de vidro pé,Pés,140.00,C099,Débora
+V01468,4 nov 2026,Design + henna,Sobrancelha,R$60,C114,Débora Alves
+V01469,04/11/2026,Alongamento em Gel,MÃO,190,C037,Tatiana Oliveira
+V01470,04/11/2026,fibra,Mão,"R$ 144,00",C030,Vanessa Martins
+V01471,04/11/2026,Fibra vidro,Mão,160.00 ,C107,Letícia Oliveira
+V01472,04/11/2026,unha decorada,Mão,45.00,C088,yasmin nascimento
+V01473,4/11/2026,Alongamento em Gel,Mãos,R$190,C006,Sabrina Teixeira
+V01474,05/11/2026,Manicure Simples,Mãos,"R$ 45,00",C096,ALINE PEREIRA
+V01475,05/11/2026,banho de gel,Mão,pago,C039,Beatriz Moreira
+V01476,05/11/2026,Design + henna,Sobrancelha,60.00,0000,Yasmin Barros
+V1477,05/11/26,Design de Sobrancelha,Sobrancelha,45.00,C109,Yasmin Pereira
+,,,,,,
+V01235,13/10/2026,Fibra de Vidro,Mão,170,C026,Helena Souza
+V01479,05/11/2026,design sob.,Sob.,"R$ 65,00",c071,Natália Alves
+V01480,05/11/2026,Esmaltação em Gel,Mãos,70.00,C104,Beatriz Monteiro
+V01481,5/11/2026,Manutenção de Fibra,Mãos,120 reais,c097,Gabriela Moreira 
+V01482,06/11/26,ESMALTAÇÃO EM GEL,Mão,R$70,C024,yasmin araújo
+V01483,06/11/2026,fibra d vidro,Mao,160.00,C081,Isabela Mendes
+V01484,06/11/2026,Micro pigmentação,sobrancelha,650 reais,C042,Priscila Souza
+V01485,06/11/26,,Sobrancelha,"250,00",C112,Patrícia Nascimento 
+V01486,06/11/2026,podologia,PÉ,R$108,C106,Vanessa Rocha 
+V01487,06/11/2026,DESIGN DE SOBRANCELHA,Sombrancelha,45.00,C089,Yasmin Barros
+V01488,06/11/2026,design sob.,Sombrancelha,R$45,C030,Vanessa Martins
+V01489,06/11/2026,Micropigmentação,Sobrancelha,650.00,,Tatiana Freitas
+V01490,06/11/2026,Design + henna,Sombrancelha,"60,00",C110,Camila Freitas
+V01572,14/11/2026,gel nos pés,Pe,"80,00",C088,Yasmin Nascimento 
+V01492,06/11/2026,BANHO DE GEL,MÃO,110.00,C110,Camila Freitas
+v01493,06/11/26,Banho gel,MÃO,110.00,C104,beatriz monteiro
+V01494,6/11/2026,alongamento em gél,Mão,190.00,C009,Isabela Santos
+V01495,2026-11-07,Banho gel,mao,110.00,,Eduarda Moreira
+V01496,07/11/2026,Esmaltação em Gel,mão,"R$ 59,50",C034,Daniela
+V01497,07/11/2026,Pedicure Simples,Pé,"R$ 45,00",C104, Beatriz Monteiro
+V01498,07-11-2026,Manicure Simples,Mão,35,C007,Amanda A.
+V01678,25/11/2026,Design com Henna,Sobrancelha,60,C027,Gabriela Fernandes 
+V01500,07/11/2026,Banho de Gel,,110,C010,Ana Oliveira
+V01501,07/11/26,Retoque micro,Sobrancelha,250.00,c107,LETÍCIA OLIVEIRA
+V01502,07/11/2026,Spa dos Pés,Pé,"R$ 95,00",C102,Fernanda Fernandes
+V01503,07/11/2026,FIBRA PÉ,Pé,140.00,C034,Daniela Barros
+V01504,7 nov 2026,Design de Sobrancelha,sobrancelhas,45.00,C026,Helena Souza
+V01505,07-11-2026,Design + henna,sobrancelhas,60.00,c117,Tatiana Lima
+V01506,7 nov 2026,Micro pigmentação,Pé,650.00,C115,yasmin teixeira
+V01764,03/12/2026,design com henna,Sobrancelha,60 reais,C026,Helena Souza
+V01508,07/11/2026,Esmaltação em Gél,Mão,R$70,C055,Débora  Barros
+V01509,07/11/2026,Manicure simples,Mão,0,C050,Renata Oliveira
+V01510,2026-11-07,Pedicure com Podologia,PÉ,120.00,C059,Yasmin Santos
+V01511,07/11/2026,Spa dos pés,Pé,R$95,C019,Bruna Silva
+V01512,7/11/2026,Design com Henna,SOBRANCELHA,"60,00",C100,RAQUEL ARAÚJO
+V01513,09/11/2026,Esmaltação em Gel,Mao,R$70,C110,Camila Freitas
+V01514,10/11/26,Blindagem de Unhas,Mao,76.50,C056,TATIANA ALVES
+V01515,10/11/2026,RETOQUE MICRO,sobrancelha,250.00,c030,Vanessa Martins
+V01516,10/11,Pedicure simples,Pe,"38,25",C088,YASMIN NASCIMENTO
+V01517,10-11-2026,Esmaltação em Gel,,70,C043,Helena
+V01518,10/11/2026,Pedicure com Podologia,Pé,120.00,C094,MARIANA SOUZA
+V01519,10/11/2026,Manicure Simples,Mão,35.00,C007,AMANDA ALVES
+V01520,10/11/2026,Brow Lamination,Sobrancelha,130,C120,Larissa Souza
+V01521,2026-11-10,PEDICURE,Mão,38.25,C097,Gabriela Moreira
+V01522,11/11/2026,REMOÇÃO,Mão,45.00,C052,Patricia Alves
+V01523,11/11/2026,Esmaltação em Gel,Mão,"63,00",C112,Patrícia Nascimento
+V01524,11/11/2026,alongamento gel,Mao,"190,00",C069,carolina pereira
+V01525,11/11/2026,Esmaltação em Gel,MÃO,"70,00",C043,helena nascimento
+V01526,11/11/2026,esmalt. gel,,59.50,C007,Amanda Alves
+V01527,11/11/2026,FIBRA PÉ,pé,140,C116,tatiana rodrigues
+V01528,11/11/2026,Pedicure Simples,,45.00,C098,Yasmin Ribeiro
+V01529,11/11/2026,Design + henna,SOBRANCELHA,60.00,C042,Priscila Souza
+V01530,2026-11-11,esmaltação gel,Mão,R$70,C109, Yasmin Pereira
+V01531,11/11/2026,Manicure Simples,Mao,"50,00",C022,Eduarda Nascimento
+V01532,11/11/2026,esmaltação gel,Mão,59.50,C062,Juliana Rodrigues
+V01533,11/11/2026,Manicure Simples,mão,35.00,C049,Tatiana Freitas
+V01534,11/11/2026,tirar gel,Mãos,fiado,0000,yasmin pereira
+V01535,12/11/2026,ESMALTAÇÃO EM GEL,Mão,"R$ 70,00",C024,Yasmin Araújo 
+V01536,12/11/2026,Design com Henna,Sombrancelha,"R$ 60,00",C080,Patrícia
+V01537,12/11/2026,pedi simples,Pé,"R$ 60,00",78,maria souza
+V01538,12/11/2026,Spa dos pés,Pé,0,C112,patrícia nascimento
+V01539,12/11/26,Blindagem de Unhas,mão,90.00,C081,Isabela Mendes 
+V01540,2026-11-12,Gel mão,mao,70.00,C009, Isabela Santos
+V01541,12/11/2026,Nail Art,MÃO,60,C118,cliente nova
+V01542,12/11/2026,Esmaltação em Gel nos Pés,,"R$ 80,00",c117,TATIANA LIMA
+V01543,12/11/2026,Pedicure com Podologia,pé,"120,00",C118,Helena Freitas
+V01544,12/11/2026,mani simples,Mão,"R$ 45,00",, Yasmin Nascimento
+v01545,12/11/2026,Pedicure Simples,pe,38.25,C081,Isabela Mendes
+V01546,12/11/2026,Esmaltação em Gel,mao,"R$ 80,00",C118, Helena Freitas
+V01547,12/11/26,Esmaltacao em gel,Mão,70.00,C100,Raquel Araújo
+V01548,12/11/2026,Esmaltação em Gel nos Pés,Pé,"R$ 80,00",C019,Bruna Silva
+V01549,13/11/2026,Design de Sobrancelha,Sobrancelha,"R$ 45,00",C040,Daniela Oliveira
+V01550,13/11,gel nos pés,pe,"80,00",C107,Letícia Oliveira
+V01551,2026-11-13,Design com Henna,Sobrancelha,60.00,C064,amanda cardoso
+V01552,13/11/2026,Design de Sobrancelha,Sob.,45.00,C104,Beatriz Monteiro 
+V01553,13/11/2026,Blindagem de Unhas,Mão,R$90,C007,Amanda Alves
+V01554,13/11/26,Fibra de Vidor,Mão,R$160,C091,Daniela Gomes
+V01555,13.11.2026,Esmaltacao em gel nos pes,Pés,R$80,C071,Natália  Alves
+V01556,13/11/2026,Brow Lamination,sobrancelhas,R$117,C065,Eduarda Rodrigues
+V01557,2026-11-13,Spa dos pés,Pé,?,C039,Beatriz Moreira
+V01558,13/11/2026,pedicure simpres,PÉ,45.00,C076,MARIANA ROCHA
+V01559,13/11/2026,remoção fibra,Mão,45.00,C057,Beatriz Freitas 
+V01560,13/11/2026,DESIGN DE SOBRANCELHA,sobrancelha,45.00,C049,TATIANA FREITAS
+V01561,13/11/2026,manicure simpres,Mão,,C96,ALINE PEREIRA
+V01562,13/11/2026,Design de sobrancelha,Sobrancelha,45.00,C007,Amanda Alves
+V01563,2026-11-13,Banho de Gel,Mão,"110,00",C096,Aline Pereira
+V01564,13/11/2026,Desing de Sobrancelha,SOBRANCELHA,"45,00",C047,Gabriela Rodrigues 
+V01565,14-11-2026,tintura sob.,sobrancelha,40.00,C034,Daniela Barros
+V01566,14/11/2026,Manicure  Simples,Mão,"29,8",C054,Patricia Martins
+V01567,14/11/2026,Nail Art,Mão,-50.00,C055,Débora Barros
+V01568,14/11/2026,pedi + podologia,Pé,120.00,C039,Beatriz M.
+V00936,12/09/2026,henna,sobrancelha,60 reais,C104,Beatriz Monteiro 
+V01570,14-11-2026,Manicure Simples,Mão,35.00,C020,Yasmin Costa
+V01571,,Spa dos Pés,pe,"80,8",c026,Helena Souza 
+V01491,06/11/2026,Blindagem de Unhas,,R$100,C119,Renata
+V01573,14/11/2026,Design de Sobrancelha,Sobrancelha,45.00,26,Helena Souza
+V01574,14/11,Spa das Mãos,Mão,65.00,C006,Sabrina  Teixeira
+V01575,14/11/2026,spa dos pes,Pé,95 reais,C118,Helena Freitas
+V01576,14/11/2026,Pedicure simples,Pé,"R$ 45,00",C027,Gabriela Fernandes
+V01607,19-11-2026,design sob.,,45.00,C073,Paula G.
+V01578,14/11/2026,tintura sob.,sobrancelha,40,C109,Yasmin Pereira
+V00570,07-08-2026,fibra d vidro,Mão,fiado,C081,Isabela Mendes
+V01580,14/11/2026,Pedicure Simples,Pé,45.00,C082,juliana carvalho
+V01581,2026-11-14,SPA DAS MÃOS,Mão,65.00,C095,Priscila Barros
+V01582,14/11/2026,BANHO DE GEL,,110.00,C009,Isabela Santos 
+V01583,16/11/2026,Spa das mãos,mao,fiado,c068,larissa pereira
+V01584,16.11.2026,spa dos pes,pe,95.00,C006,SABRINA TEIXEIRA
+V01585,16/11/2026,Manutenção de Fibra,Mão,"R$ 120,00",c030,Vanessa Martins
+V01586,16/11/2026,Banho de Gel,Mão,R$110,C081,isabela mendes
+V01587,16/11/2026,Esmaltação em Gel,mão,70,C038,Maria Freitas 
+V01588,16/11/2026,design sob.,,45.00,C089,Yasmin Barros 
+V01589,16/11/2026,DESIGN DE SOBRANCELHA,,45.00,C109,amiga da Bia
+V01590,17/11/2026,esmalt. gel,,"70,00",C027,Gabriela Fernandes
+V01591,17/11/2026,Blindagem de Unhas,Mão,90.00,C120,Larissa Souza
+V01592,17/11/2026,Manicure Simples,Mão,35,C005,Vanessa Souza
+V01593,17/11/26,Gel mão,Mão,R$80,C107,Letícia Oliveira
+V01594,17-11-2026,,mao,110.00,C018,Paula  Nascimento
+V01595,17/11/2026,spa das maos,Mao,65.00,C120,Larissa Souza
+V01091,29/09/2026,Remoção de Gel/Fibra,Mão,R$45,C090,Eduarda Souza
+V01597,17/11/2026,design com henna,,54.00,C081,Isabela Mendes
+V01598,17/11/2026,laminação de sobrancelha,Sobrancelha,R$130,C059,Yasmin Santos
+V01599,18/11/2026,ESMALTAÇÃO EM GEL,Mão,"R$ 70,00",C017,Beatriz Martins 
+V01600,18-11-2026,Micropigmentação,,R$585,C107,letícia oliveira
+V01601,18/11/2026,Esmaltação em Gel,mão,70.00,C019,Bruna Silva
+V01602,18/11/2026,podologia,Pé,"R$ 120,00",,Mariana Souza
+V01603,18/11,Design com Hena,,R$60,C023,Camila Rodrigues
+V01604,18/11/2026,Gel mão,Mao,70.00,C027,Gabriela Fernandes
+V01605,18/11/2026,Manicure Simples,Mão,35.00 ,C108,Yasmin Alves
+V01606,19/11/2026,podologia,Pé,"120,00",C057,Beatriz F.
+V01577,14-11-2026,MANICURE,Mão,35.00,C3,Carolina Almeida
+V00941,12/09/2026,Remoção de Gel/Fibra,Mão,45.00,C-003,CAROLINA ALMEIDA
+V01609,19/11/2026,Remoção de gel,MÃO,45 reais,C091,Daniela Gomes
+V01610,19/11/2026,Design de Sobrancelha,SOBRANCELHA,,0000,Priscila iarros
+V01611,19/11/2026,Banho de Gel,Mao,120,C119,Renata Fernandes
+V01612,19/11/2026,esmaltação gel pé,,100.00,C088,Yasmin
+V01613,19/11/2026,Tintura de sobrancelha,SOBRANCELHA,"R$ 40,00",C104,Beatriz
+V01614,19/11/2026,blindagem de unha,Mãos,fiado,C112,Patrícia Nascimento
+V01615,19/11/2026,Pedicure com Podologia,Pé,120.00,C041,Priscila Almeida
+V01616,19/11/26,Design com Henna,Sob.,"R$ 51,00",C082,Juliana
+V01617,19/11/2026,nail art,Mão,"R$ 50,00",C027,Gabriela
+V01618,20/11/2026,Esmaltação em Gel nos Pés,Pé,80.00,C094,fulana
+V01619,20/11/2026,blindagem,Mão,"105,00",C026,helena souza
+V01620,20 nov 2026,Manutenção de Fibra,,,C095,Priscila Barros
+V01444,2026-10-31,Pedicure Simples,Pé,45.00,C049,Tatiana Freitas
+v00009,09/06/2026,pedicure simpres,,45.00,C095,Priscila B.
+V01623,20/11/2026,Fibra de Vidor,Mão,R$160,c100,Raquel Araújo
+V01624,20/11/2026,Gel mão,mão,70 reais,C008,Juliana Monteiro
+V01625,21/11/26,Esmaltação em Gel nos Pés,Pé,80.00 ,19,Bruna Silva
+V01626,21/11/2026,Nail Art,Mão,"R$ 50,00",C119,RENATA FERNANDES
+V01627,21/11/2026,Pedicure Simples,pe,"R$ 45,00",C112,Patrícia
+V01628,21.11.2026,PEDICURE,Pé,45 reais,C049,
+V01629,21/11/2026,pedi + podologia,Pé,R$120,C089,Yasmin Barros
+V01630,21/11/2026,fibra,Mão,160.00,C044,Larissa Barros
+V01631,21/11/26,Manutenção de Fibra,Mão,"120,00",c014,Aline Cardoso
+V01632,21/11/2026,Manicure Simples,Mãos,35.00,C009,Isabela Santos
+V01633,21/11/26,Nail Art,Mãos,,C050,RENATA OLIVEIRA
+V01634,21/11/2026,Remoção de Gel/Fibra,Mãos,45.00,,patrícia martins
+V01635,2026-11-21,BLINDAGEM DE UNHAS,mão,?,C059,Yasmin
+V01636,21/11/2026,Retoque de Micropigmentação,Sobrancelha,225.00,C107,Letícia
+V01637,21/11/2026,spa mãos,Mão,"R$ 65,00",C062,Juliana Rodrigues
+V01638,21/11/2026,Pedicure Simples,pé,55.00,C094,Mariana Souza
+V01639,2026-11-21,Micropigmentação,Sobrancelha,650 reais,50,Renata Oliveira
+V01236,13/10/26,retoque de micropigmentacao,Sobrancelha,"R$ 250,00",C081,isabela mendes
+V01641,21/11/2026,Esmaltação em Gel,Mão,"R$ 70,00",C039,Beatriz Moreira
+V01642,21/11/2026,Manicure Simples,Mão,35.00,C021,Tatiana Gomes
+V01643,21/11/2026,brow lamination ,Sobrancelha,,39,BEATRIZ MOREIRA
+V01644,2026-11-21,Fibra de Vidro nos Pés,Pé,"R$ 150,00",C1,Renata Souza
+V01282,16/10/2026,Spa das mãos,Mão,65.00,C005,Vanessa Souza
+V01646,23/11/2026,Design de sobrancelha,Sob.,45,C-064,Amanda Cardoso
+V01647,23/11/2026,Design de Sobrancelha,,"R$ 45,00",C069,Carolina Pereira
+V01648,23 nov 2026,Nail Art,Mão,50.00,C111,Luana Alves
+V01649,23/11/2026,Esmaltação em Gel nos Pés,,80.00,C056,Tatiana Alves
+V01650,2026-11-23,Pedicure simples,Pé,"R$ 45,00",C118,HELENA FREITAS
+V01651,23-11-2026,Esmaltação em Gel nos Pés,Pés,80 reais,C111,Luana Alves
+V01652,23/11/2026,Design de Sobrancelha,Sobrancelha,45.00,C94,Mariana Souza
+V01653,23/11/26,Pedicure simples,Pé,45.00,C-026,Helena Souza
+V01654,24/11/2026,Esmaltação em Gel,Mão,"R$ 70,00",c064,Amanda Cardoso
+V01655,24/11/2026,,SOBRANCELHA,R$117,C026,Helena Souza
+V01656,24/11/2026,Fibra de Vidor,Mão,160.00,0000,mariana souza
+V01657,24/11/2026,design sobrancelha,Sobrancelha,55.00,C081,Isabela Mendes
+V00999,19.09.2026,Retoque de Micropigmentação,Sobrancelha,250.00,C006,Sabrina Teixeira
+V01659,24/11/2026,Manutenção de Fibra,,120.00,C012,Mariana Mendes
+V01660,24/11/2026,Alongamento em gel,Mãos,,C026,HELENA SOUZA
+V01661,24/11/2026,Micropigmentação ,sobrancelha,552.50 ,C90,Eduarda Souza
+V01662,24/11/2026,Esmaltação em Gel,Mão,"R$ 80,00",C095,Priscila Barros
+V01663,24/11/2026,blindagem de unha,Mão,90 reais,C043,Helena Nascimento
+V01664,24/11/2026,Esmaltação em Gel,mao,?,C27,Gabriela Fernandes
+V01665,2026-11-24,REMOÇÃO,Mão,R$45,C097,gabriela moreira
+V01666,24/11/2026,MANICURE,,"R$ 35,00",C062,Juliana Rodrigues
+V01667,25-11-2026,Blindagem de Unhas,Mão,90 reais,C030,Vanessa Martins
+V01668,25/11/2026,Retoque micro,sobrancelha,250,C089, Yasmin Barros
+V01669,25-11-2026,Design de Sobrancelha,SOBRANCELHA,"65,00",C039,beatriz moreira
+V01670,25/11/2026,Remoção de Gel/Fibra,Mão,40.50 ,100,Raquel Araújo
+V01671,25/11/2026,DESIGN DE SOBRANCELHA,Sobrancelha,45.00,0000,Asanda Monteiro
+V01672,2026-11-25,nail art,Mão,50.00,C001,Renata Souza
+V01673,25/11/2026,Alongamento em gel,Mão,"R$ 161,50",118,HELENA FREITAS
+V1674,25/11/2026,Alongamento em Gel,mão,190.00,C031,natália souza
+V01675,25/11/26,design sob.,,R$45,C027,GABRIELA FERNANDES
+V01676,25/11/2026,ESMALTAÇÃO EM GEL,Mão,63.00,C074, Amanda Monteiro
+V01677,25/11/26,Blindagem de Unhas,Mãos,765.00,C019,Bruna Silva
+V01499,07/11/26,design sob.,SOBRANCELHA,"45,00",,Yasmin Costa
+V01679,25/11/2026,Design + henna,Sobrancelha,60.00,C117,Tatiana Lima
+V01680,26/11/26,gel pé,Pé,80,C043,Helena Nascimento
+V01681,,Banho de Gel,Mãos,R$99,C114,Débora Alves
+V01682,26/11/2026,Pedicure Simples,Pé,40.50,,Ana Teixeira
+V01683,26-11-2026,blindagem de unha,mão,"90,00",C112,Patrícia Nascimento
+V01684,26/11/2026,PEDICURE,Pé,"R$ 55,00",c100,Raquel Araújo
+V01685,26/11/2026,design c/ henna,Sobrancelha,"R$ 60,00",C104,beatriz monteiro
+V01686,2026-11-26,Retoque micro,Sob.,"R$ 250,00",C051,Raquel Barros
+V01687,26/11/2026,Design de Sobrancelha,Sobrancelha,45.00 ,C104,Beatriz Monteiro 
+V01688,26/11/2026,Manutenção de Fibra,Mão,108.00,C026,helena souza
+V01689,26/11/2026,Design de Sobrancelha,Sombrancelha,45,91,Daniela Gomes
+V01690,26/11/2026,Design de sobrancelha,Sob.,45.00,C085,Carolina A.
+V01691,26/11/26,Tintura de Sobrancelha,Sobrancelha,R$34,C118,Helena Freitas
+V01692,26/11/2026,Design com Henna,Sobrancelha,60.00,C094,Mariana Souza
+V01693,27/11/2026,Desing de Sobrancelha,Sobrancelha,"45,00",C054,Patrícia Martins
+V01694,27/11/2026,Remoção de Gel/Fibra,Mão,45.00,C076,Mariana Rocha
+V01695,2026-11-27,Spa dos Pés,PÉ,85.50,C078,Maria Souza
+V01696,27/11/26,fibra de vidro pé,Pé,140,C019,Bruna Silva
+V01697,27/11/2026,design com henna,sobrancelha,60.00,C096,Aline Pereira
+V01698,27/11/2026,MANICURE,Mão,35.00,C118,helena freitas
+V01699,27/11/2026,SPA DOS PÉS,Pé,80.75,C112,Patrícia
+V01700,27-11-2026,Esmaltação em Gel nos Pés,Pé,68.00,C117,Tatiana Lima
+V01701,27/11/2026,Nail Art,mao,50.00,C120,Larissa Souza
+V01702,2026-11-27,Nail Art,,R$50,c049,Tatiana Freitas
+V01703,27/11/2026,Fibra de Vidro,Mão,"160,00",C037,Tatiana Oliveira
+V01704,27/11/2026,Manicure Simples,mao,"31,50",C026,helena souza
+V01705,27/11/2026,Tintura de Sobrancelha,Sobrancelha,40.00,C028,raquel nascimento
+V01706,27/11/2026,brow lamination ,Sobrancelha,R$150,C026,Helena Souza
+V01707,27/11/2026,Manicure Simples,Mão,"R$ 35,00",C065,Eduarda Rodrigues
+V01708,28/11/2026,fibra,Mãos,160,C017, Beatriz Martins
+V01709,28/11/26,Manicure Simples,Mão,"35,00",C045,LETÍCIA FERNANDES
+V01710,28/11/2026,Design de Sobrancelha,Sobrancelha,R$45,C083,helena mendes
+V01711,28/11/2026,Pedicure  Simples,pé,"R$ 40,50",C011,ALINE ALMEIDA
+V01712,28/11/2026,manutencao de fibra,Mão,"120,00",c112,Patrícia Nascimento
+V01713,28/11/2026,Manicure Simples,Mão,?,C104,Beatriz Monteiro
+V01714,2026-11-28,manicure,Mão,"R$ 35,00",C090,Eduarda Souza
+V01715,28/11/2026,manutenção de fibra,,fiado,C014,Aline Cardoso
+V01716,28/11/2026,Pedicure  Simples,Pé,38.25,C089,Yasmin
+V01717,28/11/2026,unha decorada,MÃO,R$50,C059,Yasmin Santos
+V01718,28/11/26,gel pé,pe,68.00,C089,Yasmin
+V01719,28/11/2026,pedi simples,Pé,"40,50",c017,Beatriz Martins
+V1720,28/11/26,PEDICURE,Pé,"R$ 45,00",C109,Yasmin Pereira
+V01721,28/11/2026,remoção fibra,MÃO,"45,00",C049,Tatiana Freitas
+V01722,28.11.2026,Gel mão,Mão,R$63,C021,Tatiana Gomes
+V01723,28/11/2026,banho de gel,Mão,110.00,C059,Yasmin Santos
+V01724,28/11/2026,Banho gel,Mão,110.00,C112,PATRÍCIA NASCIMENTO
+V01725,28/11/2026,BANHO DE GEL,Mão,0,C047,Gabriela
+V01726,28/11/2026,gel pé,Pé,80.00,C022,Eduarda Nascimento
+V00878,07/09/2026,Pedicure Simples,Pé,R$45,C024,Yasmin Araújo
+V01728,30/11/2026,gel pé,Pé,72.00 ,C027,
+V01729,30/11/26,Esmaltação em Gel nos Pés,PÉ,80 reais,C-094,Mariana Souza
+V01730,30/11/2026,Banho de Gel,Mão,"R$ 110,00",c079,Camila Barros
+V01731,30/11/26,BLINDAGEM DE UNHAS,Mão,"R$ 90,00",C024,Yasmin Araújo
+V00078,15/06/2026,MANICURE,Mão,29.75,C088,Yasmin Nascimento
+V01733,30/11/2026,Spa dos Pés,PÉ,95 reais,C062,juliana rodrigues
+V01734,2026-12-01,DESIGN DE SOBRANCELHA,Sobrancelha,45.00,C051,Raquel Barros
+V01735,ontem,mani simples,Mãos,35.00,C4,beatriz pereira
+V01736,01/12/26,esmaltação gel,Mãos,"70,00",C059,yasmin santos
+V01737,1 dez 2026,Manutenção de Fibra,mao,120.00,C119,renata fernandes
+V01738,01/12/2026,Fibra de Vidro,mão,"R$ 160,00",C035,Raquel Fernandes 
+V01739,01/12/2026,Fibra de Vidro,Mão,R$160,C026,Helena Souza
+V01740,01/12/2026,Manicure simples,Mão,31.50,0000,Letícia Oliveira
+V01741,01/12/2026,Banho de Gel,Mãos,110.00,C027,Gabriela Fernandes
+V01742,01/12/26,MANUTENÇÃO DE FIBRA,Mão,120,C024,Yasmin Araújo
+V01743,01/12/2026,esmaltação gel pé,Pé,80.00,59,YASMIN SANTOS
+V01744,2026-12-01,Design + henna,Sob.,60.00,C019,Bruna Silva
+V01745,01/12/2026,spa pés,pe,"R$ 95,00",C043,Helena
+V01746,01/12/2026,Brow Lamination,Sombrancelha,"130,00",C098,YASMIN RIBEIRO
+V01747,02/12/2026,alongamento em gél,Mão,190.00,c022,Eduarda N.
+V01748,02/12/2026,Alongamento em Gel,Mão,190.00,C019,Bruna
+V01749,02/12/2026,Spa das Mãos,MÃO,"R$ 65,00",C096,Aline Pereira
+V01750,2/12/2026,Pedicure Simples,Pé,"R$ 45,00",C024,Yasmin Araújo
+V01751,02/12/2026,Design de sobrancelha,,45.00,C050,Renata Oliveira
+V01752,02/12/2026,Pedicure com Podologia,Pe,120.00,C071,natália alves
+V01753,,spa mãos,Mãos,65.00,C080,Patrícia Freitas
+V01754,02/12/2026,Esmaltacao em gel nos pes,,80 reais,27,gabriela fernandes
+V01755,02-12-2026,Fibra de Vidro,Pé,"160,00",C027,Gabriela
+V01756,02/12/2026,Esmaltação em Gel,Mao,80.00,C109,Yasmin Pereira
+,03/12/2026,FIBRA DE VIDRO,Mão,160 reais,C007,AMANDA ALVES
+V01758,3 dez 2026,Nail art,mão,50.00,C059,Yasmin Santos
+V01759,03/12/2026,alongamento em gél,Mãos,190 reais,C006,Sabrina
+V00788,28/08/2026,Esmaltação em Gel,mão,70 reais,C068,larissa pereira
+V01761,03/12/2026,Pedicure Simples,Pé,45,C009,Isabela S.
+V01762,03/12/2026,Esmaltação em Gel,MÃO,70.00,c049,TATIANA FREITAS
+OBS: conferir caixa,,,,,,
+V00728,,design c/ henna,Sobrancelha,"60,00",C109,Yasmin
+V01507,07/11/2026,brow lamination,Sobrancelha,,C119,Renata Fernandes
+V01765,03/12/26,Design com Henna,,60.00 ,,Priscila Barros
+V01766,sab,Design de Sobrancelha,sobrancelhas,45,c037,Tatiana Oliveira
+V01767,3/12/2026,Micropigmentação,Sombrancelha,"670,00",C106,Vanessa Rocha
+V01768,03/12/2026,tirar gel,Mão,38.25,C097, Gabriela Moreira
+V01769,3/12/2026,Fibra de Vidro,mão,160.00,C096,Aline Pereira
+V01770,03/12/2026,Pedicure Simples,,45.00,c076,MARIANA ROCHA
+V01771,04/12/2026,banho de gel,mão,R$110,C011,aline almeida
+V01772,04-12-2026,Micro pigmentação,Sobrancelha,650.00 ,58,Eduarda
+V01773,04/12/26,manicure,,35.00,C021,Tatiana Gomes
+V01774,4 dez 2026,Fibra de vidro nos pés,Pe,-140.00,C068,Larissa Pereira
+V01775,04/12/2026,Fibra de Vidro,Mão,"160,00",C059,Yasmin Santos
+V01776,4/12/2026,SPA DOS PÉS,Pe,R$95,C039,Beatriz Moreira
+V01777,04/12/2026,manicure,Mão,R$35,C021,Tatiana  Gomes
+V01778,04/12/2026,PEDICURE,Pé,45.00,C104,Beatriz Monteiro
+V01779,04/12/2026,Blindagem de unhas,Mão,R$105,C052,Patrícia Alves
+V01780,04/12/2026,Gel mão,Mao,70.00,c017,Beatriz Martins
+V01781,4 dez 2026,design com henna,Sombrancelha,54,C013, Ana Alves
+V01782,04/12/2026,Manicure Simples,Mão,35.00,C092, Amanda Teixeira
+V01783,04/12/2026,Manicure  Simples,Mão,35.00,C118,helena freitas
+V01784,04/12/2026,Esmaltação em Gel nos Pés,Pé,72.00,,isabela santos
+v01785,4 dez 2026,ESMALTAÇÃO EM GEL,mao,"70,00",C111,LUANA ALVES
+V01786,04/12/2026,Esmaltação em Gél,Mão,"80,00",C074,Amanda Monteiro
+V01787,04/12/26,Esmaltação em Gel,mao,70 reais,C027, Gabriela Fernandes
+V01788,4/12/2026,Spa das Mãos,MÃO,65.00,c081,Isabela Mendes
+V01789,2026-12-04,REMOÇÃO,Mão,"R$ 55,00",C91,Daniela Gomes
+V01790,04/12/2026,Nail Art,Mão,50.00,C107,letícia oliveira
+V01791,4/12/2026,Banho de Gel,mao,110,C078,Maria Souza
+V01792,5 dez 2026,Esmaltacao em gel nos pes,Pé,?,C114,Débora Alves 
+V01793,05/12/2026,Design de sobrancelha,Sob.,"45,00",C053,Vanessa Almeida 
+V01794,05/12/2026,blindagem de unha,,90.00,C025,Fernanda Oliveira
+V00665,15/08/26,Spa dos Pés,Pé,85.50,C024,Yasmin Araújo
+V01796,5/12/2026,Micro pigmentação,SOBRANCELHA,"650,00",C030,Vanessa Martins
+V01797,05/12/2026,Esmaltação em Gel nos Pés,Pé,80.00,C038,maria freitas
+V01798,05/12/2026,Pedicure c/ podologia,PÉ,120.00,C027,Gabriela Fernandes 
+V01799,5/12/2026,pedi simples,Pé,"R$ 40,50",C120, Larissa Souza
+V01800,05/12/2026,tirar gel,Mãos,"45,00",C100,raquel araújo
+V01801,05/12/2026,Fibra de Vidro,Mão,"136,00",C007,Amanda Alves
+V01802,05/12/2026,Manutenção de Fibra,Mão,120.00,C097,Gabriela Moreira
+V01803,2026-12-05,manicure,mao,35.00,C019,Bruna Silva
+V01804,05/12/2026,Fibra de Vidro nos Pés,,126 reais,,Helena Barros
+V01805,5/12/2026,Pedicure com Podologia,Pés,"120,00",,Yasmin Santos
+V01806,05/12/2026,Gel mão,Mão,70.00,C109,Yasmin Pereira
+V01807,05/12/2026,esmaltação gel,Mao,70.00,C96,Aline Pereira
+V01808,2026-12-05,MANICURE,,R$35,C036,Paula Rodrigues
+V01809,05/12/2026,Pedicure c/ podologia,,R$120,C112,Patrícia Nascimento
+V01810,05/12/26,Manicure Simples,Mão,?,C087,fernanda freitas
+V01811,05/12/2026,Esmaltação em Gel nos Pés,Pé,80.00,C16,Natália Gomes
+v01812,05.12.2026,pedicure simpres,Pé,45,C007,Amanda Alves
+V01813,05/12/2026,Fibra vidro,Mão,170.00,C114,Débora Alves
+V01814,05/12/2026,Tintura de sobrancelha,Sobrancelha,"R$ 40,00",C046,PATRÍCIA FERNANDES
+V01815,05/12/2026,Fibra de Vidro,Mãos,"160,00",C112,Patrícia Nascimento
+V01816,05/12/26,Esmaltação em Gel,Mão,R$70,C024,Yasmin Araújo
+V01817,07.12.2026,Banho gel,Mão,"110,00",C077,juliana moreira
+V01818,7 dez 2026,Pedicure simples,Pe,,C117,Tatiana Lima 
+V01819,07/12/2026,manicure,Mão,29.75,C043,Helena Nascimento
+V01820 ,07/12/2026,Manicure  Simples,Mão,35 reais,C027,gabriela fernandes
+V01821,7/12/2026,ALONGAMENTO EM GEL,mao,171.00,c084,Larissa Ribeiro
+V01822,07/12/2026,blindagem de unha,mão,"R$ 90,00",C099,Débera Silva
+V01823,07/12/26,pedi + podologia,Pé,"R$ 120,00",C102,fernanda fernandes
+V00931,11.09.2026,Remoção de gel,MÃO,40.50,,Aline Pereira 
+V01825,08/12/2026,Desing de Sobrancelha,Sobrancelha,45.00,0000,Bruna Silva
+V01826,08-12-2026,SPA DOS PÉS,Pé,"R$ 105,00",C119,renata fernandes
+v01827,2026-12-08,Pedicure Simples,Pés,"45,00",C080,Patrícia
+V01828,,Fibra vidro,Mão,1600.00,C080,Patrícia Freitas
+V01829 ,08/12/2026,Pedicure Simples,Pé,45 reais,C112,Patrícia Nascimento
+V01830,08.12.2026,Design de Sobrancelha,Sob.,38.25,C083,Helena Mendes
+V01831,08/12/26,remocao de gel/fibra,Mão,"45,00",27,Gabriela Fernandes
+V01832,08/12/2026,Fibra de Vidro,,160,C096,Aline Pereira
+V01833,08/12/2026,Design com Hena,,"60,00",C020,Yasmin
+V01834,09/12/2026,Manicure Simples,,35.00,,Fernanda Fernandes
+V01835,09/12/2026,design de sombrancelha,Sobrancelha,?,C029,Bruna Santos
+V01836,09/12/2026,Fibra de Vidro,Mão,160.00,C7,Amanda Alves
+V01837,09/12/26,Design de Sobrancelha,Sobrancelha,45.00,C094,Mariana Souza
+V01838,09/12/26,Remoção de Gel/Fibra,Mão,60.00,0000,Helena Souza
+V01839,09/12/2026,manicure,Mão,35.00,C026,Helena  Souza
+V01840,09/12/2026,FIBRA DE VIDRO,Mão,R$160,0000,Ana Alves 
+V01841,09/12/2026,Brow Lamination,Sobrancelha,"R$110,50",c030,Vanessa Martins
+V01842,09/12/2026,banho de gel,Pé,"110,00",C095,priscila barros
+V01843,09/12/2026,fibra d vidro,Mão,R$160,C037,Tatiana Oliveira
+V01844,09/12/2026,Alongamento em Gel,,161.50,C100,Raquel Araújo
+V01845,09/12/2026,Blindagem de Unhas,Mão,R$90,C024,Yasmin A.
+V00965,15/09/2026,Spa das mãos,Mao,65 reais,C085,Carolina A.
+V01847,09/12/26,Manicure simples,mão,"R$ 35,00",C052,Patrícia Alves
+V01848,09/12/2026,Brow Lamination,SOBRANCELHA,130.00 ,C081,Isabela Mendes
+V01849,09/12/26,Fibra de Vidro,Mão,"160,00",C062,juliana rodrigues
+V01604,18/11/2026,Gel mão,Mao,70.00,C027,Gabriela Fernandes
+V01100,30/09/2026,Nail Art,Mão,50.00 ,C116,Tatiana Rodrigues
+V00167,24/06,Banho de Gel,mão,110 reais,C058,Eduarda Moreira
+V00817,01/09/2026,Pedicure Simples,Pé,45.00 ,C049,Tatiana Freitas 
+V00598,sab,esmaltação gel,Mão,"R$ 63,00",C089,Yasmin
+V01007,19/09/26,Gel mão,mao,63 reais,C096,Aline Pereira
+V00751,25/08/26,pedi simples,Mão,"R$ 45,00",C024,Yasmin
+V00036,11/06/2026,Blindagem de Unhas,Mão,90.00,C108,Yasmin Alves
+V00668,17/08/26,Banho de Gel,mão,"R$ 110,00",C119,Renata Fernandes
+V00238,01/07/2026,Brow Lamination,Sobrancelha,130.00,C078,maria souza
+V00837 ,03/09/2026,manut. fibra,Mão,102.00,C103,Amanda L.
+V01347,23/10,Manicure Simples,Mão,"R$ 35,00",C111, Luana Alves
+V01693,27/11/2026,Desing de Sobrancelha,Sobrancelha,"45,00",C054,Patrícia Martins
+V00363,15/07/2026,Design + henna,,"60,00",c096,Aline Pereira
+V01179,07/10/2026,Pedicure Simples,Pé,45.00,c024,Yasmin Araújo
+V00069,13.06.2026,Micropigmentação,Sobrancelha,585.00,C027,Gabriela
+V00561,06/08,Manicure simples,Mão,"R$ 29,75",C048,Sabrina
+V00911,10/09/2026,Fibra vidro,Mão,180,C002,ANA TEIXEIRA
+V01006,19/09/2026,manut. fibra,Mão,pago,c119,RENATA FERNANDES
+V00703,20/08/26,mani simples,Mão,35.00,C094,Mariana Souza
+V00612,12/08/2026,alongamento gel,Pé,190,C109,yasmin pereira
+V01833,08/12/2026,Design com Hena,,"60,00",C020,Yasmin
+V01458,03/11/26,Manicure Simples,Mãos,29.75,C046,Patrícia Fernandes
+V00297,07/07/2026,design sobrancelha,Sobrancelha,"R$38,25",C035,RAQUEL FERNANDES
+V00744,24/08/2026,Pedicure Simples,Pé,"R$40,50",C-005,vanessa souza
+V01407,29/10/2026,Esmaltação em Gel nos Pés,Pé,R$80,C097,Gabriela Moreira 
+V00980 ,17/09/26,Manicure simples,,"R$ 29,75",C083,Helena Mendes
+V00842,03/09/26,Fibra vidro,Mão,160 reais,C85,carolina alves
+V01478,05.11.2026,REMOÇÃO,Mão,45.00,C019,Bruna Silva
+V01593,17/11/26,Gel mão,Mão,R$80,C107,Letícia Oliveira
+V00296,07/07/2026,BANHO DE GEL,Mão,,C026,Helena S.
+V01110,01/10/26,Design de Sobrancelha,Sobrancelha,45.00,C082,Juliana Caevalho
+V00875,05-09-2026,manut. fibra,Mão,120.00,C28,raquel nascimento
+V00791,28/08/2026,Pedicure Simples,PÉ,pago,C088,Yasmin Nascimento
+V00035,11/06/2026,Manutenção de Fibra,mão,120,C097,Gabriela M.
